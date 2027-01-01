@@ -25,27 +25,31 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.merge_commit_sha }}
           fetch-depth: 0
-          persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: 22
           registry-url: https://npm.pkg.github.com
           scope: '@c3ry5'
-      - run: npm ci
-      - name: Select release version
+      - name: Prepare version commit and tag
         id: version
-        run: |
-          version=$(node scripts/release-version.mjs)
-          npm version "$version" --no-git-tag-version --allow-same-version
-          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+        run: bash scripts/prepare-release.sh
+      - run: npm ci
       - run: npm test
-      - name: Create release for the merged commit
+      - name: Push version and create release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.version.outputs.tag }}
+          DEVELOP_SHA: ${{ github.event.pull_request.head.sha }}
+          PUSH_RELEASE: ${{ steps.version.outputs.push }}
         run: |
+          if [[ "$PUSH_RELEASE" == true ]]; then
+            git push --atomic origin HEAD:refs/heads/main "refs/tags/$TAG"
+          fi
+          if [[ "$(git ls-remote origin refs/heads/develop | cut -f1)" == "$DEVELOP_SHA" ]]; then
+            git push origin HEAD:refs/heads/develop || echo "::warning::Merge main into develop to sync the release version."
+          fi
           if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" --target "$(git rev-parse HEAD)" --generate-notes
+            gh release create "$TAG" --verify-tag --generate-notes
           fi
       - run: npm publish
         env:
