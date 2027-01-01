@@ -1,28 +1,52 @@
-name: Publish GitHub Package
+name: Release and publish
 
 on:
-  release:
-    types: [published]
+  pull_request:
+    branches: [main]
+    types: [closed]
 
 permissions:
-  contents: read
+  contents: write
   packages: write
 
+concurrency:
+  group: dictionaryofcolour-release
+  cancel-in-progress: false
+
 jobs:
-  publish:
+  release:
+    if: >-
+      github.event.pull_request.merged == true &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref == 'develop'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: ${{ github.event.pull_request.merge_commit_sha }}
+          fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           registry-url: https://npm.pkg.github.com
           scope: '@c3ry5'
-      - name: Check release tag against package version
-        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
       - run: npm ci
+      - name: Select release version
+        id: version
+        run: |
+          version=$(node scripts/release-version.mjs)
+          npm version "$version" --no-git-tag-version --allow-same-version
+          echo "tag=v$version" >> "$GITHUB_OUTPUT"
+      - run: npm test
+      - name: Create release for the merged commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$(git rev-parse HEAD)" --generate-notes
+          fi
       - run: npm publish
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ github.token }}

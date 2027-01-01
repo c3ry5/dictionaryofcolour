@@ -93,9 +93,8 @@ module resolution and resolveJsonModule.
 
 The package is configured to publish as `@c3ry5/dictionaryofcolour` from
 [c3ry5/dictionaryofcolour](https://github.com/c3ry5/dictionaryofcolour).
-Until the first release, use the local package above.
 
-### Install after the first release
+### Install from GitHub Packages
 
 Add this line to the consuming project's `.npmrc` so only the `@c3ry5`
 scope uses GitHub Packages.
@@ -124,22 +123,23 @@ const wada = createDictionary(data)
 console.log(wada.findCombinations({ contains: 'hermosa-pink' }))
 ```
 
-### Publish a release
+### Develop and release
 
-1. Run `npm ci`, `npm test` and `npm pack --dry-run`. Check that the tarball
-   includes `data/LICENSE.md`. Confirm the code licence before public distribution.
-2. Commit and push the package and workflow to `main`. For subsequent releases,
-   increment the version in both package files before tagging.
-3. [Create a GitHub release](https://github.com/c3ry5/dictionaryofcolour/releases/new)
-   targeting the prepared commit. Use `v` followed by the exact package version
-   for the tag, for example `v0.1.0`.
-4. Publish the release and check the [Actions run](https://github.com/c3ry5/dictionaryofcolour/actions).
-   Verify the package visibility and access settings on GitHub.
+1. Work on `develop`. Run `npm test`, commit your changes and push to `origin develop`.
+2. Open a [pull request from develop to main](https://github.com/c3ry5/dictionaryofcolour/compare/main...develop).
+   Review the changes and merge when ready to publish. Keep the develop branch
+   for future work. A merge commit keeps the two branches' shared history.
+3. Check the [Actions run](https://github.com/c3ry5/dictionaryofcolour/actions).
+   The [workflow](.github/workflows/publish.yml) tests the merged commit,
+   creates a GitHub release with generated notes and publishes the npm package.
+   It uses the built-in GitHub token. Direct pushes and unmerged PRs skip release.
 
-The [publish workflow](.github/workflows/publish.yml) checks the tag,
-installs dependencies and runs `npm publish` using GitHub's built-in
-`GITHUB_TOKEN`. The `prepublishOnly` script runs the tests before upload.
-Pushing a commit or tag alone does not publish a package.
+The latest stable tag in the merged history determines the next patch version.
+For example, `v0.1.0` leads to `v0.1.1`. The workflow changes package files
+only on the runner. To choose a higher version, run a command such as
+`npm version 0.2.0 --no-git-tag-version` on develop and commit both package files.
+If publishing fails after release creation, fix the registry issue and rerun
+the failed job to reuse the same tag.
 
 See [GitHub's npm registry guide](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)
 for authentication and package access details.
