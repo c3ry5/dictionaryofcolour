@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import Ajv from 'ajv'
-import { createDictionary } from 'dictionaryofcolour'
+import { createDictionary } from '@c3ry5/dictionaryofcolour'
 
 const read = file => JSON.parse(readFileSync(new URL('../data/' + file, import.meta.url), 'utf8'))
 const validate = new Ajv().compile(read('schema.json'))
@@ -35,7 +35,7 @@ test('rejects invalid values, duplicate IDs and broken references', () => {
   }
 })
 
-import { exportPalette, toRGB, toHSL, toCMYK, toOKLCH } from 'dictionaryofcolour'
+import { exportPalette, toRGB, toHSL, toCMYK, toOKLCH } from '@c3ry5/dictionaryofcolour'
 const wada = createDictionary(read('wada.json'))
 test('catalogue and nearest colour', () => {
   assert.equal(read('wada.json').colours.length, 159)

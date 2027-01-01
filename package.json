@@ -1,7 +1,6 @@
 {
-  "name": "dictionaryofcolour",
+  "name": "@c3ry5/dictionaryofcolour",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "exports": {
     ".": {
@@ -28,5 +27,12 @@
     "dist",
     "data"
   ],
-  "types": "./dist/index.d.ts"
+  "types": "./dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/c3ry5/dictionaryofcolour.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }

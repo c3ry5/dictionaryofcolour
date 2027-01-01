@@ -16,11 +16,11 @@ node example.mjs
 
 The [example](example.mjs) prints palettes containing Hermosa Pink.
 The package builds to ES modules with TypeScript declarations and has no
-runtime dependencies. It is private while the dataset is in development.
+runtime dependencies.
 
 ```js
-import { createDictionary } from 'dictionaryofcolour'
-import sample from 'dictionaryofcolour/sample.json' with { type: 'json' }
+import { createDictionary } from '@c3ry5/dictionaryofcolour'
+import sample from '@c3ry5/dictionaryofcolour/sample.json' with { type: 'json' }
 
 const book = createDictionary(sample)
 book.getColour('ink')                         // { id: 'ink', name: 'Ink', hex: '#203049' }
@@ -55,8 +55,8 @@ Search by colour name, combination number or #RRGGBB. Open a palette to
 inspect its values and copy CSS variables, Tailwind v4 theme CSS or JSON tokens.
 
 ```js
-import data from 'dictionaryofcolour/wada.json' with { type: 'json' }
-import { createDictionary, exportPalette } from 'dictionaryofcolour'
+import data from '@c3ry5/dictionaryofcolour/wada.json' with { type: 'json' }
+import { createDictionary, exportPalette } from '@c3ry5/dictionaryofcolour'
 
 const wada = createDictionary(data)
 const closest = wada.nearest('#f9c1cf')
@@ -83,17 +83,63 @@ and run `npm test` before accepting changes.
 ## Install from a local npm package
 
 Run `npm pack` in this repository. In another project, run
-`npm install /path/to/dictionaryofcolour-0.1.0.tgz` and use the Wada API
+`npm install /path/to/c3ry5-dictionaryofcolour-0.1.0.tgz` and use the Wada API
 example above. The package includes ES modules, TypeScript declarations,
 JSON datasets, schema and data licence. The explorer stays in this repository.
 For TypeScript with Node ESM use a .mts file or a module package, NodeNext
 module resolution and resolveJsonModule.
 
-## Registry release
+## GitHub Packages
 
-Before a public release, confirm the npm name and code licence, preserve
-data/LICENSE.md, and review the files with `npm pack --dry-run`. If the
-package name changes, update imports and the lockfile too. Sign in with
-`npm login`, remove the private flag with `npm pkg delete private`, then
-run `npm publish --access public` from the repository. The prepublishOnly
-script runs the test suite. Increment the version for each subsequent release.
+The package is configured to publish as `@c3ry5/dictionaryofcolour` from
+[c3ry5/dictionaryofcolour](https://github.com/c3ry5/dictionaryofcolour).
+Until the first release, use the local package above.
+
+### Install after the first release
+
+Add this line to the consuming project's `.npmrc` so only the `@c3ry5`
+scope uses GitHub Packages.
+
+```ini
+@c3ry5:registry=https://npm.pkg.github.com
+```
+
+GitHub requires authentication even for public npm packages. Use your
+GitHub username and a personal access token (classic) with `read:packages`
+as the password when prompted. Your account also needs read access to the
+package. Keep the token out of the repository.
+
+```sh
+npm login --scope=@c3ry5 --auth-type=legacy --registry=https://npm.pkg.github.com
+npm install @c3ry5/dictionaryofcolour
+```
+
+Use the scope for both the library and its JSON data.
+
+```js
+import { createDictionary } from '@c3ry5/dictionaryofcolour'
+import data from '@c3ry5/dictionaryofcolour/wada.json' with { type: 'json' }
+
+const wada = createDictionary(data)
+console.log(wada.findCombinations({ contains: 'hermosa-pink' }))
+```
+
+### Publish a release
+
+1. Run `npm ci`, `npm test` and `npm pack --dry-run`. Check that the tarball
+   includes `data/LICENSE.md`. Confirm the code licence before public distribution.
+2. Commit and push the package and workflow to `main`. For subsequent releases,
+   increment the version in both package files before tagging.
+3. [Create a GitHub release](https://github.com/c3ry5/dictionaryofcolour/releases/new)
+   targeting the prepared commit. Use `v` followed by the exact package version
+   for the tag, for example `v0.1.0`.
+4. Publish the release and check the [Actions run](https://github.com/c3ry5/dictionaryofcolour/actions).
+   Verify the package visibility and access settings on GitHub.
+
+The [publish workflow](.github/workflows/publish.yml) checks the tag,
+installs dependencies and runs `npm publish` using GitHub's built-in
+`GITHUB_TOKEN`. The `prepublishOnly` script runs the tests before upload.
+Pushing a commit or tag alone does not publish a package.
+
+See [GitHub's npm registry guide](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)
+for authentication and package access details.
