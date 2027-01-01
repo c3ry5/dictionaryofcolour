@@ -16,7 +16,8 @@
     "test": "npm run build && node --test",
     "prepare": "npm run build",
     "start": "npm run build && python3 -m http.server 8080 --bind 127.0.0.1",
-    "prepublishOnly": "npm test"
+    "prepublishOnly": "npm test",
+    "build:site": "npm run build && node scripts/build-site.mjs"
   },
   "devDependencies": {
     "ajv": "^8.21.0",

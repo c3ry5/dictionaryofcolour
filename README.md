@@ -69,6 +69,18 @@ to toRGB (bytes), toHSL (degrees and percentages), toOKLCH (unit lightness,
 chroma and degrees), or toCMYK (generic approximation in percentages).
 Prefer the optional cmyk array from the catalogue for print reference.
 
+## GitHub Pages
+
+[Open the colour explorer](https://c3ry5.github.io/dictionaryofcolour/).
+The [Pages workflow](.github/workflows/pages.yml) tests and builds the site on
+pushes to `main`, independently of the GitHub Packages release. It can also
+be run manually from Actions on `main`. Select **GitHub Actions** as the
+source under **Settings → Pages** before the first deployment.
+
+Run `npm run build:site` to generate `_site/`. This directory is replaced
+on every build. Preview it with `python3 -m http.server 8081 --bind 127.0.0.1 --directory _site`.
+Keep asset URLs relative so they resolve under `/dictionaryofcolour/`.
+
 ## Provenance
 
 Adapted from [Matt DesLauriers’ dataset](https://github.com/mattdesl/dictionary-of-colour-combinations)
