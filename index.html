@@ -2,6 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Cerys Williams">
 <title>Dictionary of Colour</title>
 <style>
 *{box-sizing:border-box}
@@ -9,7 +10,9 @@ body{margin:4vw auto;padding:0 4vw;max-width:1500px;background:#faf8f1;color:#24
 header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header,footer,small,nav,button,input,select,output{font:13px/1.5 monospace}
 header,footer{border-block:1px solid;padding:12px 0;text-transform:uppercase;letter-spacing:.08em}
-h1{font-weight:400;letter-spacing:-.055em;font-size:clamp(44px,7.7vw,120px);margin:.45em 0}
+h1{font-weight:400;letter-spacing:-.055em;font-size:clamp(44px,7.7vw,120px);margin:.4em 0 .18em}
+.intro{max-width:66ch;font-size:clamp(17px,1.5vw,21px);line-height:1.5;margin:0 0 1.6em}
+.intro a{text-underline-offset:.16em}
 em{color:#b63c28}
 button,input,select{color:inherit;background:transparent;border:1px solid #aca99e;padding:9px;cursor:pointer}
 input{width:min(100%,340px);cursor:text}
@@ -27,15 +30,18 @@ article{margin:16px 0;line-height:1.6}
 article small{display:block}
 a{color:inherit}
 </style>
-<header><span>Sanzo Wada</span><span>159 colours &nbsp; / &nbsp; 348 combinations</span></header>
+<header><span>Digital explorer by Cerys Williams</span><span>159 colours &nbsp; / &nbsp; 348 combinations</span></header>
 <h1>Dictionary <em>of</em> Colour</h1>
+<p class="intro">Sanzo Wada (1883–1967) was a Japanese artist, costume designer and colour researcher.
+Explore 348 of his palettes from
+<a href="https://en.seigensha.com/books/978-4-86152-247-5/"><cite>A Dictionary of Color Combinations</cite></a>.</p>
 <nav>
 <input type="search" aria-label="Search by name, number or HEX" placeholder="Colour, palette number or #RRGGBB">
 <select aria-label="Palette size"><option value="">All sizes</option><option value="2">Pairs</option><option value="3">Trios</option><option value="4">Quartets</option></select>
 <output aria-live="polite"></output>
 </nav>
 <main></main>
-<footer><a href="https://github.com/mattdesl/dictionary-of-colour-combinations">Data by Matt DesLauriers</a><a href="data/LICENSE.md">MIT licence</a></footer>
+<footer><a href="data/LICENSE.md">Data licence</a></footer>
 <dialog aria-label="Palette details">
 <div class="row"><strong></strong><button id="close">Close ×</button></div>
 <section></section>
