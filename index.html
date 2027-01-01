@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dictionary of Colour</title>
+<style>
+*{box-sizing:border-box}
+body{margin:4vw auto;padding:0 4vw;max-width:1500px;background:#faf8f1;color:#24241e;font:16px Georgia,serif}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer,small,nav,button,input,select,output{font:13px/1.5 monospace}
+header,footer{border-block:1px solid;padding:12px 0;text-transform:uppercase;letter-spacing:.08em}
+h1{font-weight:400;letter-spacing:-.055em;font-size:clamp(44px,7.7vw,120px);margin:.45em 0}
+em{color:#b63c28}
+button,input,select{color:inherit;background:transparent;border:1px solid #aca99e;padding:9px;cursor:pointer}
+input{width:min(100%,340px);cursor:text}
+button:hover,button:focus-visible{border-color:currentColor}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,295px),1fr));gap:32px 24px;margin:26px 0}
+.card{border:0;padding:0;text-align:left}
+.card:hover small{text-decoration:underline}
+.strip{display:flex;height:145px;margin-bottom:9px}
+.strip span{flex:1}
+.card small{display:block;margin-bottom:4px}
+.card b{font:17px/1.4 Georgia}
+dialog{width:min(94%,620px);background:#faf8f1;color:inherit;padding:22px;border:0}
+dialog::backdrop{background:#1119}
+article{margin:16px 0;line-height:1.6}
+article small{display:block}
+a{color:inherit}
+</style>
+<header><span>Sanzo Wada</span><span>159 colours &nbsp; / &nbsp; 348 combinations</span></header>
+<h1>Dictionary <em>of</em> Colour</h1>
+<nav>
+<input type="search" aria-label="Search by name, number or HEX" placeholder="Colour, palette number or #RRGGBB">
+<select aria-label="Palette size"><option value="">All sizes</option><option value="2">Pairs</option><option value="3">Trios</option><option value="4">Quartets</option></select>
+<output aria-live="polite"></output>
+</nav>
+<main></main>
+<footer><a href="https://github.com/mattdesl/dictionary-of-colour-combinations">Data by Matt DesLauriers</a><a href="data/LICENSE.md">MIT licence</a></footer>
+<dialog aria-label="Palette details">
+<div class="row"><strong></strong><button id="close">Close ×</button></div>
+<section></section>
+<div class="row"><select aria-label="Export format"><option value="css">CSS variables</option><option value="tailwind">Tailwind v4</option><option value="tokens">Design tokens</option></select><button id="copy">Copy palette</button></div>
+</dialog>
+<script type="module" src="./explorer.js"></script>
+</html>

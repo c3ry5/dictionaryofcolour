@@ -1,0 +1,4523 @@
+{
+  "version": 1,
+  "source": "Sanzo Wada, A Dictionary of Colour Combinations via https://github.com/mattdesl/dictionary-of-colour-combinations (MIT). Upstream profile-converted sRGB and CMYK percentages. Source array order within palettes. colors.json SHA-256 555f11c32eb8133078fd470dd7d5320533aaa8b636f12fa06a8dd3d0ee2703b4",
+  "colours": [
+    {
+      "id": "hermosa-pink",
+      "name": "Hermosa Pink",
+      "hex": "#f9c1ce",
+      "cmyk": [
+        0,
+        30,
+        6,
+        0
+      ]
+    },
+    {
+      "id": "corinthian-pink",
+      "name": "Corinthian Pink",
+      "hex": "#f8b6ba",
+      "cmyk": [
+        0,
+        35,
+        15,
+        0
+      ]
+    },
+    {
+      "id": "cameo-pink",
+      "name": "Cameo Pink",
+      "hex": "#e0b3b6",
+      "cmyk": [
+        10,
+        32,
+        19,
+        0
+      ]
+    },
+    {
+      "id": "fawn",
+      "name": "Fawn",
+      "hex": "#d1b0a7",
+      "cmyk": [
+        18,
+        31,
+        30,
+        0
+      ]
+    },
+    {
+      "id": "light-brown-drab",
+      "name": "Light Brown Drab",
+      "hex": "#b59392",
+      "cmyk": [
+        8,
+        30,
+        20,
+        25
+      ]
+    },
+    {
+      "id": "coral-red",
+      "name": "Coral Red",
+      "hex": "#f58e84",
+      "cmyk": [
+        0,
+        55,
+        40,
+        0
+      ]
+    },
+    {
+      "id": "fresh-color",
+      "name": "Fresh Color",
+      "hex": "#f6917e",
+      "cmyk": [
+        0,
+        53,
+        45,
+        0
+      ]
+    },
+    {
+      "id": "grenadine-pink",
+      "name": "Grenadine Pink",
+      "hex": "#f48067",
+      "cmyk": [
+        0,
+        62,
+        58,
+        0
+      ]
+    },
+    {
+      "id": "eosine-pink",
+      "name": "Eosine Pink",
+      "hex": "#f37f94",
+      "cmyk": [
+        0,
+        63,
+        23,
+        0
+      ]
+    },
+    {
+      "id": "spinel-red",
+      "name": "Spinel Red",
+      "hex": "#f27291",
+      "cmyk": [
+        0,
+        70,
+        21,
+        0
+      ]
+    },
+    {
+      "id": "old-rose",
+      "name": "Old Rose",
+      "hex": "#d46d7a",
+      "cmyk": [
+        15,
+        70,
+        40,
+        0
+      ]
+    },
+    {
+      "id": "eugenia-red-a",
+      "name": "Eugenia Red | A",
+      "hex": "#e2625e",
+      "cmyk": [
+        7,
+        76,
+        60,
+        0
+      ]
+    },
+    {
+      "id": "eugenia-red-b",
+      "name": "Eugenia Red | B",
+      "hex": "#da525d",
+      "cmyk": [
+        0,
+        80,
+        50,
+        10
+      ]
+    },
+    {
+      "id": "raw-sienna",
+      "name": "Raw Sienna",
+      "hex": "#bb7125",
+      "cmyk": [
+        18,
+        58,
+        100,
+        12
+      ]
+    },
+    {
+      "id": "vinaceous-tawny",
+      "name": "Vinaceous Tawny",
+      "hex": "#c56127",
+      "cmyk": [
+        17,
+        72,
+        100,
+        6
+      ]
+    },
+    {
+      "id": "jasper-red",
+      "name": "Jasper Red",
+      "hex": "#eb5324",
+      "cmyk": [
+        2,
+        83,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "spectrum-red",
+      "name": "Spectrum Red",
+      "hex": "#e31f26",
+      "cmyk": [
+        5,
+        100,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "red-orange",
+      "name": "Red Orange",
+      "hex": "#dd4027",
+      "cmyk": [
+        9,
+        90,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "etruscan-red",
+      "name": "Etruscan Red",
+      "hex": "#c55347",
+      "cmyk": [
+        16,
+        80,
+        74,
+        6
+      ]
+    },
+    {
+      "id": "burnt-sienna",
+      "name": "Burnt Sienna",
+      "hex": "#ae5224",
+      "cmyk": [
+        22,
+        76,
+        100,
+        15
+      ]
+    },
+    {
+      "id": "ochre-red",
+      "name": "Ochre Red",
+      "hex": "#ab544d",
+      "cmyk": [
+        18,
+        73,
+        63,
+        20
+      ]
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet",
+      "hex": "#cb2f43",
+      "cmyk": [
+        10,
+        95,
+        72,
+        7
+      ]
+    },
+    {
+      "id": "carmine",
+      "name": "Carmine",
+      "hex": "#cc1236",
+      "cmyk": [
+        0,
+        100,
+        75,
+        16
+      ]
+    },
+    {
+      "id": "indian-lake",
+      "name": "Indian Lake",
+      "hex": "#c53c69",
+      "cmyk": [
+        12,
+        89,
+        35,
+        9
+      ]
+    },
+    {
+      "id": "rosolanc-purple",
+      "name": "Rosolanc Purple",
+      "hex": "#b73f74",
+      "cmyk": [
+        30,
+        90,
+        33,
+        0
+      ]
+    },
+    {
+      "id": "pomegranite-purple",
+      "name": "Pomegranite Purple",
+      "hex": "#b71f57",
+      "cmyk": [
+        23,
+        100,
+        50,
+        6
+      ]
+    },
+    {
+      "id": "hydrangea-red",
+      "name": "Hydrangea Red",
+      "hex": "#a94151",
+      "cmyk": [
+        38,
+        90,
+        70,
+        0
+      ]
+    },
+    {
+      "id": "brick-red",
+      "name": "Brick Red",
+      "hex": "#a84222",
+      "cmyk": [
+        22,
+        84,
+        100,
+        18
+      ]
+    },
+    {
+      "id": "carmine-red",
+      "name": "Carmine Red",
+      "hex": "#a62c37",
+      "cmyk": [
+        25,
+        95,
+        80,
+        16
+      ]
+    },
+    {
+      "id": "pompeian-red",
+      "name": "Pompeian Red",
+      "hex": "#ab2439",
+      "cmyk": [
+        18,
+        97,
+        74,
+        19
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "hex": "#a72144",
+      "cmyk": [
+        30,
+        100,
+        70,
+        10
+      ]
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "hex": "#7c4226",
+      "cmyk": [
+        35,
+        74,
+        90,
+        35
+      ]
+    },
+    {
+      "id": "hays-russet",
+      "name": "Hay's Russet",
+      "hex": "#793327",
+      "cmyk": [
+        37,
+        85,
+        87,
+        35
+      ]
+    },
+    {
+      "id": "vandyke-red",
+      "name": "Vandyke Red",
+      "hex": "#82241f",
+      "cmyk": [
+        32,
+        95,
+        95,
+        33
+      ]
+    },
+    {
+      "id": "pansy-purple",
+      "name": "Pansy Purple",
+      "hex": "#7d133a",
+      "cmyk": [
+        34,
+        100,
+        60,
+        34
+      ]
+    },
+    {
+      "id": "pale-burnt-lake",
+      "name": "Pale Burnt Lake",
+      "hex": "#802626",
+      "cmyk": [
+        25,
+        90,
+        80,
+        40
+      ]
+    },
+    {
+      "id": "violet-red",
+      "name": "Violet Red",
+      "hex": "#642d5e",
+      "cmyk": [
+        75,
+        100,
+        50,
+        5
+      ]
+    },
+    {
+      "id": "vistoris-lake",
+      "name": "Vistoris Lake",
+      "hex": "#6d4145",
+      "cmyk": [
+        40,
+        71,
+        55,
+        40
+      ]
+    },
+    {
+      "id": "sulpher-yellow",
+      "name": "Sulpher Yellow",
+      "hex": "#f5ecc2",
+      "cmyk": [
+        4,
+        4,
+        28,
+        0
+      ]
+    },
+    {
+      "id": "pale-lemon-yellow",
+      "name": "Pale Lemon Yellow",
+      "hex": "#ffefae",
+      "cmyk": [
+        0,
+        4,
+        38,
+        0
+      ]
+    },
+    {
+      "id": "naples-yellow",
+      "name": "Naples Yellow",
+      "hex": "#fbe6a0",
+      "cmyk": [
+        2,
+        7,
+        44,
+        0
+      ]
+    },
+    {
+      "id": "ivory-buff",
+      "name": "Ivory Buff",
+      "hex": "#ebd3a2",
+      "cmyk": [
+        8,
+        15,
+        40,
+        0
+      ]
+    },
+    {
+      "id": "seashell-pink",
+      "name": "Seashell Pink",
+      "hex": "#fdd4bd",
+      "cmyk": [
+        0,
+        19,
+        23,
+        0
+      ]
+    },
+    {
+      "id": "light-pinkish-cinnamon",
+      "name": "Light Pinkish Cinnamon",
+      "hex": "#fcc79b",
+      "cmyk": [
+        0,
+        25,
+        40,
+        0
+      ]
+    },
+    {
+      "id": "pinkish-cinnamon",
+      "name": "Pinkish Cinnamon",
+      "hex": "#eeb480",
+      "cmyk": [
+        5,
+        32,
+        53,
+        0
+      ]
+    },
+    {
+      "id": "cinnamon-buff",
+      "name": "Cinnamon Buff",
+      "hex": "#fdc57e",
+      "cmyk": [
+        0,
+        25,
+        57,
+        0
+      ]
+    },
+    {
+      "id": "cream-yellow",
+      "name": "Cream Yellow",
+      "hex": "#fdbf68",
+      "cmyk": [
+        0,
+        28,
+        68,
+        0
+      ]
+    },
+    {
+      "id": "golden-yellow",
+      "name": "Golden Yellow",
+      "hex": "#f3a257",
+      "cmyk": [
+        2,
+        42,
+        74,
+        0
+      ]
+    },
+    {
+      "id": "vinaceous-cinnamon",
+      "name": "Vinaceous Cinnamon",
+      "hex": "#eea78c",
+      "cmyk": [
+        4,
+        40,
+        42,
+        0
+      ]
+    },
+    {
+      "id": "ochraceous-salmon",
+      "name": "Ochraceous Salmon",
+      "hex": "#d8a37b",
+      "cmyk": [
+        15,
+        38,
+        55,
+        0
+      ]
+    },
+    {
+      "id": "isabella-color",
+      "name": "Isabella Color",
+      "hex": "#c5a56e",
+      "cmyk": [
+        15,
+        28,
+        60,
+        10
+      ]
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "hex": "#c59f6b",
+      "cmyk": [
+        5,
+        26,
+        56,
+        20
+      ]
+    },
+    {
+      "id": "olive-buff",
+      "name": "Olive Buff",
+      "hex": "#c1c494",
+      "cmyk": [
+        16,
+        6,
+        42,
+        12
+      ]
+    },
+    {
+      "id": "ecru",
+      "name": "Ecru",
+      "hex": "#c2ae93",
+      "cmyk": [
+        20,
+        25,
+        40,
+        6
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "hex": "#fff200",
+      "cmyk": [
+        0,
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "lemon-yellow",
+      "name": "Lemon Yellow",
+      "hex": "#f8ed43",
+      "cmyk": [
+        5,
+        0,
+        85,
+        0
+      ]
+    },
+    {
+      "id": "apricot-yellow",
+      "name": "Apricot Yellow",
+      "hex": "#ffdd00",
+      "cmyk": [
+        0,
+        10,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "pyrite-yellow",
+      "name": "Pyrite Yellow",
+      "hex": "#cab356",
+      "cmyk": [
+        23,
+        25,
+        80,
+        0
+      ]
+    },
+    {
+      "id": "olive-ocher",
+      "name": "Olive Ocher",
+      "hex": "#d6b43e",
+      "cmyk": [
+        18,
+        26,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "yellow-ocher",
+      "name": "Yellow Ocher",
+      "hex": "#e2b540",
+      "cmyk": [
+        12,
+        28,
+        88,
+        0
+      ]
+    },
+    {
+      "id": "orange-yellow",
+      "name": "Orange Yellow",
+      "hex": "#fcb315",
+      "cmyk": [
+        0,
+        33,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "yellow-orange",
+      "name": "Yellow Orange",
+      "hex": "#f99d1b",
+      "cmyk": [
+        0,
+        45,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "apricot-orange",
+      "name": "Apricot Orange",
+      "hex": "#f68c50",
+      "cmyk": [
+        0,
+        55,
+        75,
+        0
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "hex": "#f37420",
+      "cmyk": [
+        0,
+        68,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "peach-red",
+      "name": "Peach Red",
+      "hex": "#f15a30",
+      "cmyk": [
+        0,
+        80,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "english-red",
+      "name": "English Red",
+      "hex": "#d96629",
+      "cmyk": [
+        13,
+        73,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "cinnamon-rufous",
+      "name": "Cinnamon Rufous",
+      "hex": "#c27544",
+      "cmyk": [
+        20,
+        60,
+        82,
+        5
+      ]
+    },
+    {
+      "id": "orange-rufous",
+      "name": "Orange Rufous",
+      "hex": "#c16b27",
+      "cmyk": [
+        18,
+        65,
+        100,
+        8
+      ]
+    },
+    {
+      "id": "sulphine-yellow",
+      "name": "Sulphine Yellow",
+      "hex": "#c19f2c",
+      "cmyk": [
+        24,
+        32,
+        100,
+        4
+      ]
+    },
+    {
+      "id": "khaki",
+      "name": "Khaki",
+      "hex": "#bc892b",
+      "cmyk": [
+        24,
+        45,
+        100,
+        6
+      ]
+    },
+    {
+      "id": "citron-yellow",
+      "name": "Citron Yellow",
+      "hex": "#b2b73e",
+      "cmyk": [
+        35,
+        17,
+        95,
+        0
+      ]
+    },
+    {
+      "id": "citrine",
+      "name": "Citrine",
+      "hex": "#b09f36",
+      "cmyk": [
+        36,
+        32,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "buffy-citrine",
+      "name": "Buffy Citrine",
+      "hex": "#96874d",
+      "cmyk": [
+        42,
+        40,
+        82,
+        8
+      ]
+    },
+    {
+      "id": "dark-citrine",
+      "name": "Dark Citrine",
+      "hex": "#8b835b",
+      "cmyk": [
+        38,
+        34,
+        67,
+        20
+      ]
+    },
+    {
+      "id": "light-grayish-olive",
+      "name": "Light Grayish Olive",
+      "hex": "#848061",
+      "cmyk": [
+        43,
+        36,
+        62,
+        19
+      ]
+    },
+    {
+      "id": "krongbergs-green",
+      "name": "Krongbergs Green",
+      "hex": "#84875e",
+      "cmyk": [
+        48,
+        35,
+        70,
+        12
+      ]
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "hex": "#837e31",
+      "cmyk": [
+        48,
+        38,
+        100,
+        15
+      ]
+    },
+    {
+      "id": "orange-citrine",
+      "name": "Orange Citrine",
+      "hex": "#986f2d",
+      "cmyk": [
+        28,
+        48,
+        92,
+        24
+      ]
+    },
+    {
+      "id": "sudan-brown",
+      "name": "Sudan Brown",
+      "hex": "#a36752",
+      "cmyk": [
+        25,
+        60,
+        65,
+        19
+      ]
+    },
+    {
+      "id": "olive-green",
+      "name": "Olive Green",
+      "hex": "#6b7140",
+      "cmyk": [
+        56,
+        40,
+        85,
+        22
+      ]
+    },
+    {
+      "id": "light-brownish-olive",
+      "name": "Light Brownish Olive",
+      "hex": "#806e4b",
+      "cmyk": [
+        42,
+        46,
+        73,
+        24
+      ]
+    },
+    {
+      "id": "deep-grayish-olive",
+      "name": "Deep Grayish Olive",
+      "hex": "#635a3a",
+      "cmyk": [
+        50,
+        48,
+        78,
+        37
+      ]
+    },
+    {
+      "id": "pale-raw-umber",
+      "name": "Pale Raw Umber",
+      "hex": "#71502f",
+      "cmyk": [
+        46,
+        63,
+        87,
+        32
+      ]
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia",
+      "hex": "#644b1e",
+      "cmyk": [
+        48,
+        60,
+        100,
+        40
+      ]
+    },
+    {
+      "id": "madder-brown",
+      "name": "Madder Brown",
+      "hex": "#762c19",
+      "cmyk": [
+        36,
+        88,
+        100,
+        38
+      ]
+    },
+    {
+      "id": "mars-brown-tobacco",
+      "name": "Mars Brown Tobacco",
+      "hex": "#653514",
+      "cmyk": [
+        39,
+        76,
+        100,
+        47
+      ]
+    },
+    {
+      "id": "vandyke-brown",
+      "name": "Vandyke Brown",
+      "hex": "#4b3317",
+      "cmyk": [
+        56,
+        71,
+        97,
+        52
+      ]
+    },
+    {
+      "id": "turquoise-green",
+      "name": "Turquoise Green",
+      "hex": "#b5decc",
+      "cmyk": [
+        29,
+        0,
+        24,
+        0
+      ]
+    },
+    {
+      "id": "glaucous-green",
+      "name": "Glaucous Green",
+      "hex": "#b4cdc2",
+      "cmyk": [
+        30,
+        9,
+        24,
+        0
+      ]
+    },
+    {
+      "id": "dark-greenish-glaucous",
+      "name": "Dark Greenish Glaucous",
+      "hex": "#b7c2a9",
+      "cmyk": [
+        30,
+        15,
+        36,
+        0
+      ]
+    },
+    {
+      "id": "yellow-green",
+      "name": "Yellow Green",
+      "hex": "#afd472",
+      "cmyk": [
+        35,
+        0,
+        72,
+        0
+      ]
+    },
+    {
+      "id": "light-green-yellow",
+      "name": "Light Green Yellow",
+      "hex": "#c7d14f",
+      "cmyk": [
+        26,
+        5,
+        85,
+        0
+      ]
+    },
+    {
+      "id": "night-green",
+      "name": "Night Green",
+      "hex": "#87c540",
+      "cmyk": [
+        52,
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "id": "olive-yellow",
+      "name": "Olive Yellow",
+      "hex": "#a6a159",
+      "cmyk": [
+        40,
+        30,
+        80,
+        0
+      ]
+    },
+    {
+      "id": "artemesia-green",
+      "name": "Artemesia Green",
+      "hex": "#709390",
+      "cmyk": [
+        57,
+        28,
+        39,
+        8
+      ]
+    },
+    {
+      "id": "andover-green",
+      "name": "Andover Green",
+      "hex": "#6d7e77",
+      "cmyk": [
+        60,
+        40,
+        50,
+        10
+      ]
+    },
+    {
+      "id": "rainette-green",
+      "name": "Rainette Green",
+      "hex": "#8fa071",
+      "cmyk": [
+        42,
+        20,
+        62,
+        10
+      ]
+    },
+    {
+      "id": "chromium-green",
+      "name": "Chromium Green",
+      "hex": "#719470",
+      "cmyk": [
+        50,
+        16,
+        58,
+        20
+      ]
+    },
+    {
+      "id": "pistachio-green",
+      "name": "Pistachio Green",
+      "hex": "#648f7b",
+      "cmyk": [
+        64,
+        29,
+        56,
+        6
+      ]
+    },
+    {
+      "id": "sea-green",
+      "name": "Sea Green",
+      "hex": "#00b49b",
+      "cmyk": [
+        80,
+        0,
+        51,
+        0
+      ]
+    },
+    {
+      "id": "benzol-green",
+      "name": "Benzol Green",
+      "hex": "#00978d",
+      "cmyk": [
+        100,
+        15,
+        55,
+        0
+      ]
+    },
+    {
+      "id": "light-porcelain-green",
+      "name": "Light Porcelain Green",
+      "hex": "#00908a",
+      "cmyk": [
+        86,
+        22,
+        50,
+        3
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "hex": "#489b6e",
+      "cmyk": [
+        75,
+        21,
+        73,
+        0
+      ]
+    },
+    {
+      "id": "dull-viridian-green",
+      "name": "Dull Viridian Green",
+      "hex": "#009465",
+      "cmyk": [
+        90,
+        20,
+        80,
+        0
+      ]
+    },
+    {
+      "id": "oil-green",
+      "name": "Oil Green",
+      "hex": "#819238",
+      "cmyk": [
+        53,
+        28,
+        100,
+        8
+      ]
+    },
+    {
+      "id": "diamine-green",
+      "name": "Diamine Green",
+      "hex": "#1a7444",
+      "cmyk": [
+        87,
+        32,
+        91,
+        18
+      ]
+    },
+    {
+      "id": "cossack-green",
+      "name": "Cossack Green",
+      "hex": "#437742",
+      "cmyk": [
+        76,
+        32,
+        91,
+        18
+      ]
+    },
+    {
+      "id": "lincoln-green",
+      "name": "Lincoln Green",
+      "hex": "#555832",
+      "cmyk": [
+        60,
+        48,
+        86,
+        37
+      ]
+    },
+    {
+      "id": "blackish-olive",
+      "name": "Blackish Olive",
+      "hex": "#42533e",
+      "cmyk": [
+        56,
+        32,
+        63,
+        55
+      ]
+    },
+    {
+      "id": "deep-slate-olive",
+      "name": "Deep Slate Olive",
+      "hex": "#253122",
+      "cmyk": [
+        76,
+        60,
+        80,
+        62
+      ]
+    },
+    {
+      "id": "nile-blue",
+      "name": "Nile Blue",
+      "hex": "#bce4e5",
+      "cmyk": [
+        25,
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "pale-kings-blue",
+      "name": "Pale King's Blue",
+      "hex": "#a7d4e4",
+      "cmyk": [
+        33,
+        4,
+        7,
+        0
+      ]
+    },
+    {
+      "id": "light-glaucous-blue",
+      "name": "Light Glaucous Blue",
+      "hex": "#a5c8d1",
+      "cmyk": [
+        35,
+        10,
+        14,
+        0
+      ]
+    },
+    {
+      "id": "salvia-blue",
+      "name": "Salvia Blue",
+      "hex": "#97acc8",
+      "cmyk": [
+        41,
+        25,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "cobalt-green",
+      "name": "Cobalt Green",
+      "hex": "#96d1aa",
+      "cmyk": [
+        42,
+        0,
+        42,
+        0
+      ]
+    },
+    {
+      "id": "calamine-blue",
+      "name": "Calamine BLue",
+      "hex": "#78cdd0",
+      "cmyk": [
+        50,
+        0,
+        20,
+        0
+      ]
+    },
+    {
+      "id": "venice-green",
+      "name": "Venice Green",
+      "hex": "#62c6bf",
+      "cmyk": [
+        58,
+        0,
+        30,
+        0
+      ]
+    },
+    {
+      "id": "cerulian-blue",
+      "name": "Cerulian Blue",
+      "hex": "#0093a5",
+      "cmyk": [
+        84,
+        26,
+        32,
+        0
+      ]
+    },
+    {
+      "id": "peacock-blue",
+      "name": "Peacock Blue",
+      "hex": "#00939b",
+      "cmyk": [
+        100,
+        19,
+        43,
+        0
+      ]
+    },
+    {
+      "id": "green-blue",
+      "name": "Green Blue",
+      "hex": "#099197",
+      "cmyk": [
+        82,
+        24,
+        40,
+        3
+      ]
+    },
+    {
+      "id": "olympic-blue",
+      "name": "Olympic Blue",
+      "hex": "#5a82b3",
+      "cmyk": [
+        69,
+        44,
+        10,
+        0
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "hex": "#006eb8",
+      "cmyk": [
+        95,
+        54,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "antwarp-blue",
+      "name": "Antwarp Blue",
+      "hex": "#007190",
+      "cmyk": [
+        100,
+        40,
+        30,
+        10
+      ]
+    },
+    {
+      "id": "helvetia-blue",
+      "name": "Helvetia Blue",
+      "hex": "#005b8d",
+      "cmyk": [
+        100,
+        62,
+        19,
+        10
+      ]
+    },
+    {
+      "id": "dark-medici-blue",
+      "name": "Dark Medici Blue",
+      "hex": "#547076",
+      "cmyk": [
+        70,
+        45,
+        45,
+        15
+      ]
+    },
+    {
+      "id": "dusky-green",
+      "name": "Dusky Green",
+      "hex": "#004f46",
+      "cmyk": [
+        100,
+        30,
+        64,
+        50
+      ]
+    },
+    {
+      "id": "deep-lyons-blue",
+      "name": "Deep Lyons Blue",
+      "hex": "#1c4286",
+      "cmyk": [
+        100,
+        85,
+        15,
+        6
+      ]
+    },
+    {
+      "id": "violet-blue",
+      "name": "Violet Blue",
+      "hex": "#40456a",
+      "cmyk": [
+        85,
+        79,
+        38,
+        16
+      ]
+    },
+    {
+      "id": "vandar-poels-blue",
+      "name": "Vandar Poel's Blue",
+      "hex": "#064f6e",
+      "cmyk": [
+        100,
+        73,
+        43,
+        10
+      ]
+    },
+    {
+      "id": "dark-tyrian-blue",
+      "name": "Dark Tyrian Blue",
+      "hex": "#12354e",
+      "cmyk": [
+        90,
+        66,
+        36,
+        50
+      ]
+    },
+    {
+      "id": "dull-violet-black",
+      "name": "Dull Violet Black",
+      "hex": "#1e0e3f"
+    },
+    {
+      "id": "deep-indigo",
+      "name": "Deep Indigo",
+      "hex": "#051230",
+      "cmyk": [
+        100,
+        92,
+        52,
+        60
+      ]
+    },
+    {
+      "id": "deep-slate-green",
+      "name": "Deep Slate Green",
+      "hex": "#112f2c",
+      "cmyk": [
+        80,
+        50,
+        60,
+        70
+      ]
+    },
+    {
+      "id": "grayish-lavender-a",
+      "name": "Grayish Lavender - A",
+      "hex": "#b5b1d8",
+      "cmyk": [
+        28,
+        28,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "grayish-lavender-b",
+      "name": "Grayish Lavender - B",
+      "hex": "#c0a9b3",
+      "cmyk": [
+        25,
+        33,
+        20,
+        0
+      ]
+    },
+    {
+      "id": "laelia-pink",
+      "name": "Laelia Pink",
+      "hex": "#ca92a8",
+      "cmyk": [
+        20,
+        48,
+        18,
+        0
+      ]
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "hex": "#b984af",
+      "cmyk": [
+        28,
+        54,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "eupatorium-purple",
+      "name": "Eupatorium Purple",
+      "hex": "#bf5892",
+      "cmyk": [
+        25,
+        79,
+        12,
+        0
+      ]
+    },
+    {
+      "id": "light-mauve",
+      "name": "Light Mauve",
+      "hex": "#9a72aa",
+      "cmyk": [
+        43,
+        62,
+        5,
+        0
+      ]
+    },
+    {
+      "id": "aconite-violet",
+      "name": "Aconite Violet",
+      "hex": "#a36aa5",
+      "cmyk": [
+        39,
+        68,
+        5,
+        0
+      ]
+    },
+    {
+      "id": "dull-blue-violet",
+      "name": "Dull Blue Violet",
+      "hex": "#80719e",
+      "cmyk": [
+        57,
+        60,
+        17,
+        0
+      ]
+    },
+    {
+      "id": "dark-soft-violet",
+      "name": "Dark Soft Violet",
+      "hex": "#66629c",
+      "cmyk": [
+        70,
+        68,
+        13,
+        0
+      ]
+    },
+    {
+      "id": "blue-violet",
+      "name": "Blue Violet",
+      "hex": "#6450a1",
+      "cmyk": [
+        72,
+        80,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "purple-drab",
+      "name": "Purple Drab",
+      "hex": "#84565b",
+      "cmyk": [
+        38,
+        65,
+        49,
+        26
+      ]
+    },
+    {
+      "id": "deep-violet-plumbeous",
+      "name": "Deep Violet / Plumbeous",
+      "hex": "#70727c",
+      "cmyk": [
+        61,
+        52,
+        43,
+        7
+      ]
+    },
+    {
+      "id": "veronia-purple",
+      "name": "Veronia Purple",
+      "hex": "#8c4c62",
+      "cmyk": [
+        42,
+        78,
+        46,
+        15
+      ]
+    },
+    {
+      "id": "dark-slate-purple",
+      "name": "Dark Slate Purple",
+      "hex": "#704357",
+      "cmyk": [
+        64,
+        85,
+        60,
+        10
+      ]
+    },
+    {
+      "id": "taupe-brown",
+      "name": "Taupe Brown",
+      "hex": "#7a4456",
+      "cmyk": [
+        30,
+        70,
+        35,
+        40
+      ]
+    },
+    {
+      "id": "violet-carmine",
+      "name": "Violet Carmine",
+      "hex": "#713b4c",
+      "cmyk": [
+        64,
+        90,
+        70,
+        10
+      ]
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "hex": "#4f4086",
+      "cmyk": [
+        85,
+        90,
+        18,
+        0
+      ]
+    },
+    {
+      "id": "red-violet",
+      "name": "Red Violet",
+      "hex": "#59256a",
+      "cmyk": [
+        76,
+        100,
+        25,
+        15
+      ]
+    },
+    {
+      "id": "cotinga-purple",
+      "name": "Cotinga Purple",
+      "hex": "#501345",
+      "cmyk": [
+        66,
+        100,
+        42,
+        40
+      ]
+    },
+    {
+      "id": "dusky-madder-violet",
+      "name": "Dusky Madder Violet",
+      "hex": "#4e1d4c",
+      "cmyk": [
+        75,
+        100,
+        46,
+        30
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "hex": "#ffffff",
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "neutral-gray",
+      "name": "Neutral Gray",
+      "hex": "#b6bfc1",
+      "cmyk": [
+        29,
+        18,
+        20,
+        0
+      ]
+    },
+    {
+      "id": "mineral-gray",
+      "name": "Mineral Gray",
+      "hex": "#a2b0ad",
+      "cmyk": [
+        33,
+        18,
+        25,
+        7
+      ]
+    },
+    {
+      "id": "warm-gray",
+      "name": "Warm Gray",
+      "hex": "#a1a39a",
+      "cmyk": [
+        37,
+        28,
+        36,
+        3
+      ]
+    },
+    {
+      "id": "slate-color",
+      "name": "Slate Color",
+      "hex": "#34454c",
+      "cmyk": [
+        85,
+        70,
+        62,
+        30
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "hex": "#111314",
+      "cmyk": [
+        20,
+        10,
+        15,
+        100
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "id": "1",
+      "colours": [
+        "english-red",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "2",
+      "colours": [
+        "yellow-orange",
+        "dark-tyrian-blue"
+      ]
+    },
+    {
+      "id": "3",
+      "colours": [
+        "raw-sienna",
+        "pale-lemon-yellow"
+      ]
+    },
+    {
+      "id": "4",
+      "colours": [
+        "isabella-color",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "5",
+      "colours": [
+        "cossack-green",
+        "vandar-poels-blue"
+      ]
+    },
+    {
+      "id": "6",
+      "colours": [
+        "grenadine-pink",
+        "deep-indigo"
+      ]
+    },
+    {
+      "id": "7",
+      "colours": [
+        "orange",
+        "glaucous-green"
+      ]
+    },
+    {
+      "id": "8",
+      "colours": [
+        "cinnamon-rufous",
+        "grayish-lavender-a"
+      ]
+    },
+    {
+      "id": "9",
+      "colours": [
+        "violet-red",
+        "dull-blue-violet"
+      ]
+    },
+    {
+      "id": "10",
+      "colours": [
+        "cinnamon-rufous",
+        "dark-citrine"
+      ]
+    },
+    {
+      "id": "11",
+      "colours": [
+        "ivory-buff",
+        "mineral-gray"
+      ]
+    },
+    {
+      "id": "12",
+      "colours": [
+        "isabella-color",
+        "green-blue"
+      ]
+    },
+    {
+      "id": "13",
+      "colours": [
+        "raw-sienna",
+        "veronia-purple"
+      ]
+    },
+    {
+      "id": "14",
+      "colours": [
+        "spinel-red",
+        "naples-yellow"
+      ]
+    },
+    {
+      "id": "15",
+      "colours": [
+        "benzol-green",
+        "grayish-lavender-a"
+      ]
+    },
+    {
+      "id": "16",
+      "colours": [
+        "vandyke-red",
+        "pale-kings-blue"
+      ]
+    },
+    {
+      "id": "17",
+      "colours": [
+        "eugenia-red-b",
+        "sea-green"
+      ]
+    },
+    {
+      "id": "18",
+      "colours": [
+        "fawn",
+        "dusky-madder-violet"
+      ]
+    },
+    {
+      "id": "19",
+      "colours": [
+        "mars-brown-tobacco",
+        "night-green"
+      ]
+    },
+    {
+      "id": "20",
+      "colours": [
+        "calamine-blue",
+        "laelia-pink"
+      ]
+    },
+    {
+      "id": "21",
+      "colours": [
+        "grenadine-pink",
+        "sea-green"
+      ]
+    },
+    {
+      "id": "22",
+      "colours": [
+        "yellow",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "23",
+      "colours": [
+        "cinnamon-buff",
+        "light-mauve"
+      ]
+    },
+    {
+      "id": "24",
+      "colours": [
+        "sepia",
+        "veronia-purple"
+      ]
+    },
+    {
+      "id": "25",
+      "colours": [
+        "etruscan-red",
+        "nile-blue"
+      ]
+    },
+    {
+      "id": "26",
+      "colours": [
+        "golden-yellow",
+        "pale-raw-umber"
+      ]
+    },
+    {
+      "id": "27",
+      "colours": [
+        "corinthian-pink",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "28",
+      "colours": [
+        "madder-brown",
+        "deep-indigo"
+      ]
+    },
+    {
+      "id": "29",
+      "colours": [
+        "krongbergs-green",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "30",
+      "colours": [
+        "pompeian-red",
+        "mineral-gray"
+      ]
+    },
+    {
+      "id": "31",
+      "colours": [
+        "red-orange",
+        "pale-lemon-yellow"
+      ]
+    },
+    {
+      "id": "32",
+      "colours": [
+        "ochraceous-salmon",
+        "night-green"
+      ]
+    },
+    {
+      "id": "33",
+      "colours": [
+        "raw-sienna",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "34",
+      "colours": [
+        "eosine-pink",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "35",
+      "colours": [
+        "light-brown-drab",
+        "carmine-red"
+      ]
+    },
+    {
+      "id": "36",
+      "colours": [
+        "sulphine-yellow",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "37",
+      "colours": [
+        "brick-red",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "38",
+      "colours": [
+        "diamine-green",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "39",
+      "colours": [
+        "carmine",
+        "helvetia-blue"
+      ]
+    },
+    {
+      "id": "40",
+      "colours": [
+        "vinaceous-tawny",
+        "citron-yellow"
+      ]
+    },
+    {
+      "id": "41",
+      "colours": [
+        "dark-citrine",
+        "calamine-blue"
+      ]
+    },
+    {
+      "id": "42",
+      "colours": [
+        "yellow-ocher",
+        "violet"
+      ]
+    },
+    {
+      "id": "43",
+      "colours": [
+        "corinthian-pink",
+        "aconite-violet"
+      ]
+    },
+    {
+      "id": "44",
+      "colours": [
+        "light-porcelain-green",
+        "olympic-blue"
+      ]
+    },
+    {
+      "id": "45",
+      "colours": [
+        "seashell-pink",
+        "lemon-yellow"
+      ]
+    },
+    {
+      "id": "46",
+      "colours": [
+        "orange",
+        "black"
+      ]
+    },
+    {
+      "id": "47",
+      "colours": [
+        "etruscan-red",
+        "grayish-lavender-b"
+      ]
+    },
+    {
+      "id": "48",
+      "colours": [
+        "rosolanc-purple",
+        "helvetia-blue"
+      ]
+    },
+    {
+      "id": "49",
+      "colours": [
+        "pale-kings-blue",
+        "blue"
+      ]
+    },
+    {
+      "id": "50",
+      "colours": [
+        "ivory-buff",
+        "dusky-madder-violet"
+      ]
+    },
+    {
+      "id": "51",
+      "colours": [
+        "carmine-red",
+        "blue"
+      ]
+    },
+    {
+      "id": "52",
+      "colours": [
+        "sulpher-yellow",
+        "black"
+      ]
+    },
+    {
+      "id": "53",
+      "colours": [
+        "yellow-orange",
+        "dusky-madder-violet"
+      ]
+    },
+    {
+      "id": "54",
+      "colours": [
+        "benzol-green",
+        "light-glaucous-blue"
+      ]
+    },
+    {
+      "id": "55",
+      "colours": [
+        "old-rose",
+        "white"
+      ]
+    },
+    {
+      "id": "56",
+      "colours": [
+        "grayish-lavender-b",
+        "violet"
+      ]
+    },
+    {
+      "id": "57",
+      "colours": [
+        "taupe-brown",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "58",
+      "colours": [
+        "hays-russet",
+        "sea-green"
+      ]
+    },
+    {
+      "id": "59",
+      "colours": [
+        "eosine-pink",
+        "citrine"
+      ]
+    },
+    {
+      "id": "60",
+      "colours": [
+        "pale-lemon-yellow",
+        "dark-tyrian-blue"
+      ]
+    },
+    {
+      "id": "61",
+      "colours": [
+        "light-green-yellow",
+        "cotinga-purple"
+      ]
+    },
+    {
+      "id": "62",
+      "colours": [
+        "yellow",
+        "black"
+      ]
+    },
+    {
+      "id": "63",
+      "colours": [
+        "vistoris-lake",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "64",
+      "colours": [
+        "aconite-violet",
+        "dark-soft-violet"
+      ]
+    },
+    {
+      "id": "65",
+      "colours": [
+        "sulphine-yellow",
+        "calamine-blue"
+      ]
+    },
+    {
+      "id": "66",
+      "colours": [
+        "olive-ocher",
+        "olive-green"
+      ]
+    },
+    {
+      "id": "67",
+      "colours": [
+        "olympic-blue",
+        "dark-tyrian-blue"
+      ]
+    },
+    {
+      "id": "68",
+      "colours": [
+        "light-brown-drab",
+        "yellow"
+      ]
+    },
+    {
+      "id": "69",
+      "colours": [
+        "warm-gray",
+        "black"
+      ]
+    },
+    {
+      "id": "70",
+      "colours": [
+        "raw-sienna",
+        "lincoln-green"
+      ]
+    },
+    {
+      "id": "71",
+      "colours": [
+        "pompeian-red",
+        "ochraceous-salmon"
+      ]
+    },
+    {
+      "id": "72",
+      "colours": [
+        "sulpher-yellow",
+        "pale-kings-blue"
+      ]
+    },
+    {
+      "id": "73",
+      "colours": [
+        "pale-raw-umber",
+        "rainette-green"
+      ]
+    },
+    {
+      "id": "74",
+      "colours": [
+        "turquoise-green",
+        "green-blue"
+      ]
+    },
+    {
+      "id": "75",
+      "colours": [
+        "pale-kings-blue",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "76",
+      "colours": [
+        "pale-lemon-yellow",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "77",
+      "colours": [
+        "eugenia-red-b",
+        "vandar-poels-blue"
+      ]
+    },
+    {
+      "id": "78",
+      "colours": [
+        "pinkish-cinnamon",
+        "venice-green"
+      ]
+    },
+    {
+      "id": "79",
+      "colours": [
+        "madder-brown",
+        "green-blue"
+      ]
+    },
+    {
+      "id": "80",
+      "colours": [
+        "sulpher-yellow",
+        "light-mauve"
+      ]
+    },
+    {
+      "id": "81",
+      "colours": [
+        "golden-yellow",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "82",
+      "colours": [
+        "hays-russet",
+        "dusky-madder-violet"
+      ]
+    },
+    {
+      "id": "83",
+      "colours": [
+        "olive-buff",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "84",
+      "colours": [
+        "seashell-pink",
+        "deep-slate-green"
+      ]
+    },
+    {
+      "id": "85",
+      "colours": [
+        "vinaceous-tawny",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "86",
+      "colours": [
+        "raw-sienna",
+        "sea-green"
+      ]
+    },
+    {
+      "id": "87",
+      "colours": [
+        "corinthian-pink",
+        "citron-yellow"
+      ]
+    },
+    {
+      "id": "88",
+      "colours": [
+        "seashell-pink",
+        "blue"
+      ]
+    },
+    {
+      "id": "89",
+      "colours": [
+        "yellow-orange",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "90",
+      "colours": [
+        "eosine-pink",
+        "aconite-violet"
+      ]
+    },
+    {
+      "id": "91",
+      "colours": [
+        "vistoris-lake",
+        "orange-rufous"
+      ]
+    },
+    {
+      "id": "92",
+      "colours": [
+        "coral-red",
+        "benzol-green"
+      ]
+    },
+    {
+      "id": "93",
+      "colours": [
+        "citrine",
+        "light-glaucous-blue"
+      ]
+    },
+    {
+      "id": "94",
+      "colours": [
+        "ivory-buff",
+        "dusky-green"
+      ]
+    },
+    {
+      "id": "95",
+      "colours": [
+        "hays-russet",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "96",
+      "colours": [
+        "yellow-ocher",
+        "olive"
+      ]
+    },
+    {
+      "id": "97",
+      "colours": [
+        "corinthian-pink",
+        "etruscan-red"
+      ]
+    },
+    {
+      "id": "98",
+      "colours": [
+        "madder-brown",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "99",
+      "colours": [
+        "pale-lemon-yellow",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "100",
+      "colours": [
+        "buffy-citrine",
+        "dull-blue-violet"
+      ]
+    },
+    {
+      "id": "101",
+      "colours": [
+        "cameo-pink",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "102",
+      "colours": [
+        "ivory-buff",
+        "orange-rufous"
+      ]
+    },
+    {
+      "id": "103",
+      "colours": [
+        "cinnamon-rufous",
+        "dusky-madder-violet"
+      ]
+    },
+    {
+      "id": "104",
+      "colours": [
+        "carmine-red",
+        "sulpher-yellow"
+      ]
+    },
+    {
+      "id": "105",
+      "colours": [
+        "cameo-pink",
+        "chromium-green"
+      ]
+    },
+    {
+      "id": "106",
+      "colours": [
+        "antwarp-blue",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "107",
+      "colours": [
+        "apricot-yellow",
+        "light-grayish-olive"
+      ]
+    },
+    {
+      "id": "108",
+      "colours": [
+        "eosine-pink",
+        "brick-red"
+      ]
+    },
+    {
+      "id": "109",
+      "colours": [
+        "pale-lemon-yellow",
+        "blackish-olive"
+      ]
+    },
+    {
+      "id": "110",
+      "colours": [
+        "brown",
+        "vandyke-brown"
+      ]
+    },
+    {
+      "id": "111",
+      "colours": [
+        "pale-lemon-yellow",
+        "yellow-green"
+      ]
+    },
+    {
+      "id": "112",
+      "colours": [
+        "grenadine-pink",
+        "black"
+      ]
+    },
+    {
+      "id": "113",
+      "colours": [
+        "seashell-pink",
+        "vandyke-brown"
+      ]
+    },
+    {
+      "id": "114",
+      "colours": [
+        "orange-yellow",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "115",
+      "colours": [
+        "naples-yellow",
+        "peach-red"
+      ]
+    },
+    {
+      "id": "116",
+      "colours": [
+        "cameo-pink",
+        "blue-violet"
+      ]
+    },
+    {
+      "id": "117",
+      "colours": [
+        "carmine",
+        "black"
+      ]
+    },
+    {
+      "id": "118",
+      "colours": [
+        "yellow-ocher",
+        "vandyke-brown"
+      ]
+    },
+    {
+      "id": "119",
+      "colours": [
+        "light-glaucous-blue",
+        "dark-tyrian-blue"
+      ]
+    },
+    {
+      "id": "120",
+      "colours": [
+        "cameo-pink",
+        "pompeian-red"
+      ]
+    },
+    {
+      "id": "121",
+      "colours": [
+        "brown",
+        "ochraceous-salmon",
+        "lincoln-green"
+      ]
+    },
+    {
+      "id": "122",
+      "colours": [
+        "carmine",
+        "cream-yellow",
+        "benzol-green"
+      ]
+    },
+    {
+      "id": "123",
+      "colours": [
+        "coral-red",
+        "lemon-yellow",
+        "taupe-brown"
+      ]
+    },
+    {
+      "id": "124",
+      "colours": [
+        "pale-burnt-lake",
+        "yellow-ocher",
+        "olive-yellow"
+      ]
+    },
+    {
+      "id": "125",
+      "colours": [
+        "fawn",
+        "cerulian-blue",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "126",
+      "colours": [
+        "ivory-buff",
+        "yellow-ocher",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "127",
+      "colours": [
+        "cinnamon-buff",
+        "pistachio-green",
+        "dark-soft-violet"
+      ]
+    },
+    {
+      "id": "128",
+      "colours": [
+        "corinthian-pink",
+        "venice-green",
+        "light-mauve"
+      ]
+    },
+    {
+      "id": "129",
+      "colours": [
+        "apricot-yellow",
+        "khaki",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "130",
+      "colours": [
+        "raw-sienna",
+        "carmine-red",
+        "violet"
+      ]
+    },
+    {
+      "id": "131",
+      "colours": [
+        "raw-sienna",
+        "english-red",
+        "peacock-blue"
+      ]
+    },
+    {
+      "id": "132",
+      "colours": [
+        "sulpher-yellow",
+        "golden-yellow",
+        "citrine"
+      ]
+    },
+    {
+      "id": "133",
+      "colours": [
+        "vandyke-red",
+        "citrine",
+        "sea-green"
+      ]
+    },
+    {
+      "id": "134",
+      "colours": [
+        "eosine-pink",
+        "light-mauve",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "135",
+      "colours": [
+        "sulpher-yellow",
+        "cossack-green",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "136",
+      "colours": [
+        "scarlet",
+        "dull-viridian-green",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "137",
+      "colours": [
+        "etruscan-red",
+        "cinnamon-buff",
+        "pistachio-green"
+      ]
+    },
+    {
+      "id": "138",
+      "colours": [
+        "golden-yellow",
+        "lemon-yellow",
+        "venice-green"
+      ]
+    },
+    {
+      "id": "139",
+      "colours": [
+        "salvia-blue",
+        "deep-indigo",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "140",
+      "colours": [
+        "golden-yellow",
+        "antwarp-blue",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "141",
+      "colours": [
+        "orange",
+        "yellow-green",
+        "dark-tyrian-blue"
+      ]
+    },
+    {
+      "id": "142",
+      "colours": [
+        "hydrangea-red",
+        "sulphine-yellow",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "143",
+      "colours": [
+        "blue",
+        "lilac",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "144",
+      "colours": [
+        "rosolanc-purple",
+        "orange",
+        "black"
+      ]
+    },
+    {
+      "id": "145",
+      "colours": [
+        "brown",
+        "citron-yellow",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "146",
+      "colours": [
+        "khaki",
+        "deep-grayish-olive",
+        "diamine-green"
+      ]
+    },
+    {
+      "id": "147",
+      "colours": [
+        "spinel-red",
+        "vandyke-red",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "148",
+      "colours": [
+        "olive-ocher",
+        "orange-yellow",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "149",
+      "colours": [
+        "olive-ocher",
+        "orange",
+        "deep-slate-green"
+      ]
+    },
+    {
+      "id": "150",
+      "colours": [
+        "seashell-pink",
+        "citron-yellow",
+        "glaucous-green"
+      ]
+    },
+    {
+      "id": "151",
+      "colours": [
+        "sulpher-yellow",
+        "yellow-orange",
+        "vandar-poels-blue"
+      ]
+    },
+    {
+      "id": "152",
+      "colours": [
+        "etruscan-red",
+        "hays-russet",
+        "light-glaucous-blue"
+      ]
+    },
+    {
+      "id": "153",
+      "colours": [
+        "eosine-pink",
+        "orange-yellow",
+        "citron-yellow"
+      ]
+    },
+    {
+      "id": "154",
+      "colours": [
+        "carmine",
+        "yellow",
+        "blue"
+      ]
+    },
+    {
+      "id": "155",
+      "colours": [
+        "jasper-red",
+        "benzol-green",
+        "deep-indigo"
+      ]
+    },
+    {
+      "id": "156",
+      "colours": [
+        "olive-ocher",
+        "cobalt-green",
+        "violet"
+      ]
+    },
+    {
+      "id": "157",
+      "colours": [
+        "pansy-purple",
+        "olive-ocher",
+        "olympic-blue"
+      ]
+    },
+    {
+      "id": "158",
+      "colours": [
+        "lemon-yellow",
+        "cinnamon-rufous",
+        "night-green"
+      ]
+    },
+    {
+      "id": "159",
+      "colours": [
+        "khaki",
+        "calamine-blue",
+        "grayish-lavender-a"
+      ]
+    },
+    {
+      "id": "160",
+      "colours": [
+        "sulphine-yellow",
+        "pale-raw-umber",
+        "dark-medici-blue"
+      ]
+    },
+    {
+      "id": "161",
+      "colours": [
+        "brown",
+        "pinkish-cinnamon",
+        "helvetia-blue"
+      ]
+    },
+    {
+      "id": "162",
+      "colours": [
+        "old-rose",
+        "rainette-green",
+        "lilac"
+      ]
+    },
+    {
+      "id": "163",
+      "colours": [
+        "apricot-yellow",
+        "turquoise-green",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "164",
+      "colours": [
+        "red-orange",
+        "orange-yellow",
+        "violet"
+      ]
+    },
+    {
+      "id": "165",
+      "colours": [
+        "cameo-pink",
+        "spinel-red",
+        "vistoris-lake"
+      ]
+    },
+    {
+      "id": "166",
+      "colours": [
+        "grenadine-pink",
+        "naples-yellow",
+        "deep-slate-green"
+      ]
+    },
+    {
+      "id": "167",
+      "colours": [
+        "ecru",
+        "pale-kings-blue",
+        "vandar-poels-blue"
+      ]
+    },
+    {
+      "id": "168",
+      "colours": [
+        "lemon-yellow",
+        "vandar-poels-blue",
+        "veronia-purple"
+      ]
+    },
+    {
+      "id": "169",
+      "colours": [
+        "corinthian-pink",
+        "pale-lemon-yellow",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "170",
+      "colours": [
+        "rosolanc-purple",
+        "orange-yellow",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "171",
+      "colours": [
+        "pale-burnt-lake",
+        "yellow-orange",
+        "glaucous-green"
+      ]
+    },
+    {
+      "id": "172",
+      "colours": [
+        "cinnamon-rufous",
+        "antwarp-blue",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "173",
+      "colours": [
+        "lemon-yellow",
+        "madder-brown",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "174",
+      "colours": [
+        "corinthian-pink",
+        "grayish-lavender-b",
+        "taupe-brown"
+      ]
+    },
+    {
+      "id": "175",
+      "colours": [
+        "pinkish-cinnamon",
+        "olive-buff",
+        "blue-violet"
+      ]
+    },
+    {
+      "id": "176",
+      "colours": [
+        "hermosa-pink",
+        "seashell-pink",
+        "calamine-blue"
+      ]
+    },
+    {
+      "id": "177",
+      "colours": [
+        "pale-burnt-lake",
+        "buffy-citrine",
+        "grayish-lavender-a"
+      ]
+    },
+    {
+      "id": "178",
+      "colours": [
+        "ivory-buff",
+        "light-glaucous-blue",
+        "green-blue"
+      ]
+    },
+    {
+      "id": "179",
+      "colours": [
+        "red-orange",
+        "golden-yellow",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "180",
+      "colours": [
+        "cinnamon-buff",
+        "light-mauve",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "181",
+      "colours": [
+        "carmine-red",
+        "violet",
+        "cotinga-purple"
+      ]
+    },
+    {
+      "id": "182",
+      "colours": [
+        "raw-sienna",
+        "vandyke-brown",
+        "deep-indigo"
+      ]
+    },
+    {
+      "id": "183",
+      "colours": [
+        "deep-violet-plumbeous",
+        "veronia-purple",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "184",
+      "colours": [
+        "spinel-red",
+        "ivory-buff",
+        "light-grayish-olive"
+      ]
+    },
+    {
+      "id": "185",
+      "colours": [
+        "light-brown-drab",
+        "etruscan-red",
+        "pale-lemon-yellow"
+      ]
+    },
+    {
+      "id": "186",
+      "colours": [
+        "hays-russet",
+        "ochraceous-salmon",
+        "blue"
+      ]
+    },
+    {
+      "id": "187",
+      "colours": [
+        "helvetia-blue",
+        "grayish-lavender-b",
+        "aconite-violet"
+      ]
+    },
+    {
+      "id": "188",
+      "colours": [
+        "rainette-green",
+        "salvia-blue",
+        "cobalt-green"
+      ]
+    },
+    {
+      "id": "189",
+      "colours": [
+        "lemon-yellow",
+        "deep-slate-olive",
+        "venice-green"
+      ]
+    },
+    {
+      "id": "190",
+      "colours": [
+        "ivory-buff",
+        "english-red",
+        "black"
+      ]
+    },
+    {
+      "id": "191",
+      "colours": [
+        "light-brown-drab",
+        "yellow-ocher",
+        "blue"
+      ]
+    },
+    {
+      "id": "192",
+      "colours": [
+        "cream-yellow",
+        "vandyke-brown",
+        "deep-violet-plumbeous"
+      ]
+    },
+    {
+      "id": "193",
+      "colours": [
+        "grenadine-pink",
+        "naples-yellow",
+        "light-porcelain-green"
+      ]
+    },
+    {
+      "id": "194",
+      "colours": [
+        "jasper-red",
+        "seashell-pink",
+        "olympic-blue"
+      ]
+    },
+    {
+      "id": "195",
+      "colours": [
+        "spinel-red",
+        "pale-lemon-yellow",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "196",
+      "colours": [
+        "citron-yellow",
+        "pale-kings-blue",
+        "blue-violet"
+      ]
+    },
+    {
+      "id": "197",
+      "colours": [
+        "eosine-pink",
+        "dark-soft-violet",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "198",
+      "colours": [
+        "burnt-sienna",
+        "apricot-yellow",
+        "green"
+      ]
+    },
+    {
+      "id": "199",
+      "colours": [
+        "ochre-red",
+        "light-brownish-olive",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "200",
+      "colours": [
+        "carmine-red",
+        "olive-buff",
+        "chromium-green"
+      ]
+    },
+    {
+      "id": "201",
+      "colours": [
+        "grenadine-pink",
+        "olive",
+        "cobalt-green"
+      ]
+    },
+    {
+      "id": "202",
+      "colours": [
+        "turquoise-green",
+        "cobalt-green",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "203",
+      "colours": [
+        "pale-lemon-yellow",
+        "vinaceous-cinnamon",
+        "lincoln-green"
+      ]
+    },
+    {
+      "id": "204",
+      "colours": [
+        "rosolanc-purple",
+        "cinnamon-rufous",
+        "light-glaucous-blue"
+      ]
+    },
+    {
+      "id": "205",
+      "colours": [
+        "pale-burnt-lake",
+        "vinaceous-cinnamon",
+        "violet"
+      ]
+    },
+    {
+      "id": "206",
+      "colours": [
+        "corinthian-pink",
+        "golden-yellow",
+        "cinnamon-rufous"
+      ]
+    },
+    {
+      "id": "207",
+      "colours": [
+        "sudan-brown",
+        "glaucous-green",
+        "black"
+      ]
+    },
+    {
+      "id": "208",
+      "colours": [
+        "sulpher-yellow",
+        "green-blue",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "209",
+      "colours": [
+        "ivory-buff",
+        "yellow-orange",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "210",
+      "colours": [
+        "cinnamon-buff",
+        "lemon-yellow",
+        "lincoln-green"
+      ]
+    },
+    {
+      "id": "211",
+      "colours": [
+        "apricot-orange",
+        "olive-yellow",
+        "deep-indigo"
+      ]
+    },
+    {
+      "id": "212",
+      "colours": [
+        "pompeian-red",
+        "orange-citrine",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "213",
+      "colours": [
+        "vinaceous-cinnamon",
+        "apricot-yellow",
+        "pale-kings-blue"
+      ]
+    },
+    {
+      "id": "214",
+      "colours": [
+        "ivory-buff",
+        "sudan-brown",
+        "violet"
+      ]
+    },
+    {
+      "id": "215",
+      "colours": [
+        "cream-yellow",
+        "blue",
+        "eupatorium-purple"
+      ]
+    },
+    {
+      "id": "216",
+      "colours": [
+        "jasper-red",
+        "green",
+        "black"
+      ]
+    },
+    {
+      "id": "217",
+      "colours": [
+        "pale-burnt-lake",
+        "ochraceous-salmon",
+        "diamine-green"
+      ]
+    },
+    {
+      "id": "218",
+      "colours": [
+        "helvetia-blue",
+        "grayish-lavender-a",
+        "deep-violet-plumbeous"
+      ]
+    },
+    {
+      "id": "219",
+      "colours": [
+        "jasper-red",
+        "chromium-green",
+        "dusky-green"
+      ]
+    },
+    {
+      "id": "220",
+      "colours": [
+        "pomegranite-purple",
+        "ochraceous-salmon",
+        "aconite-violet"
+      ]
+    },
+    {
+      "id": "221",
+      "colours": [
+        "carmine-red",
+        "neutral-gray",
+        "black"
+      ]
+    },
+    {
+      "id": "222",
+      "colours": [
+        "yellow-ocher",
+        "yellow-orange",
+        "orange-rufous"
+      ]
+    },
+    {
+      "id": "223",
+      "colours": [
+        "light-brown-drab",
+        "ochraceous-salmon",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "224",
+      "colours": [
+        "spinel-red",
+        "dark-medici-blue",
+        "taupe-brown"
+      ]
+    },
+    {
+      "id": "225",
+      "colours": [
+        "carmine",
+        "dusky-green",
+        "dark-slate-purple"
+      ]
+    },
+    {
+      "id": "226",
+      "colours": [
+        "vistoris-lake",
+        "cream-yellow",
+        "violet"
+      ]
+    },
+    {
+      "id": "227",
+      "colours": [
+        "hermosa-pink",
+        "light-glaucous-blue",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "228",
+      "colours": [
+        "carmine-red",
+        "pale-lemon-yellow",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "229",
+      "colours": [
+        "golden-yellow",
+        "deep-slate-olive",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "230",
+      "colours": [
+        "grenadine-pink",
+        "turquoise-green",
+        "cobalt-green"
+      ]
+    },
+    {
+      "id": "231",
+      "colours": [
+        "cameo-pink",
+        "hays-russet",
+        "olympic-blue"
+      ]
+    },
+    {
+      "id": "232",
+      "colours": [
+        "carmine",
+        "pinkish-cinnamon",
+        "deep-indigo"
+      ]
+    },
+    {
+      "id": "233",
+      "colours": [
+        "carmine-red",
+        "buffy-citrine",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "234",
+      "colours": [
+        "cinnamon-buff",
+        "pale-raw-umber",
+        "pale-kings-blue"
+      ]
+    },
+    {
+      "id": "235",
+      "colours": [
+        "ivory-buff",
+        "yellow-orange",
+        "grayish-lavender-b"
+      ]
+    },
+    {
+      "id": "236",
+      "colours": [
+        "khaki",
+        "deep-lyons-blue",
+        "purple-drab"
+      ]
+    },
+    {
+      "id": "237",
+      "colours": [
+        "carmine-red",
+        "madder-brown",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "238",
+      "colours": [
+        "ochraceous-salmon",
+        "cotinga-purple",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "239",
+      "colours": [
+        "light-brown-drab",
+        "pyrite-yellow",
+        "glaucous-green"
+      ]
+    },
+    {
+      "id": "240",
+      "colours": [
+        "fresh-color",
+        "yellow",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "241",
+      "colours": [
+        "red-orange",
+        "pale-lemon-yellow",
+        "isabella-color",
+        "dark-medici-blue"
+      ]
+    },
+    {
+      "id": "242",
+      "colours": [
+        "eosine-pink",
+        "burnt-sienna",
+        "diamine-green",
+        "black"
+      ]
+    },
+    {
+      "id": "243",
+      "colours": [
+        "raw-sienna",
+        "ivory-buff",
+        "olive-green",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "244",
+      "colours": [
+        "light-brown-drab",
+        "vinaceous-tawny",
+        "andover-green",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "245",
+      "colours": [
+        "carmine-red",
+        "oil-green",
+        "dark-tyrian-blue",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "246",
+      "colours": [
+        "corinthian-pink",
+        "brick-red",
+        "sulpher-yellow",
+        "cinnamon-buff"
+      ]
+    },
+    {
+      "id": "247",
+      "colours": [
+        "raw-sienna",
+        "apricot-yellow",
+        "benzol-green",
+        "deep-lyons-blue"
+      ]
+    },
+    {
+      "id": "248",
+      "colours": [
+        "eosine-pink",
+        "khaki",
+        "grayish-lavender-a",
+        "dark-slate-purple"
+      ]
+    },
+    {
+      "id": "249",
+      "colours": [
+        "hays-russet",
+        "ecru",
+        "olive-ocher",
+        "dark-medici-blue"
+      ]
+    },
+    {
+      "id": "250",
+      "colours": [
+        "pyrite-yellow",
+        "peach-red",
+        "sea-green",
+        "nile-blue"
+      ]
+    },
+    {
+      "id": "251",
+      "colours": [
+        "red",
+        "yellow",
+        "diamine-green",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "252",
+      "colours": [
+        "eugenia-red-b",
+        "raw-sienna",
+        "sulphine-yellow",
+        "green-blue"
+      ]
+    },
+    {
+      "id": "253",
+      "colours": [
+        "lemon-yellow",
+        "apricot-orange",
+        "cotinga-purple",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "254",
+      "colours": [
+        "corinthian-pink",
+        "sulpher-yellow",
+        "olive",
+        "laelia-pink"
+      ]
+    },
+    {
+      "id": "255",
+      "colours": [
+        "raw-sienna",
+        "pyrite-yellow",
+        "calamine-blue",
+        "black"
+      ]
+    },
+    {
+      "id": "256",
+      "colours": [
+        "vinaceous-cinnamon",
+        "orange",
+        "dull-viridian-green",
+        "black"
+      ]
+    },
+    {
+      "id": "257",
+      "colours": [
+        "spectrum-red",
+        "orange-yellow",
+        "blue",
+        "aconite-violet"
+      ]
+    },
+    {
+      "id": "258",
+      "colours": [
+        "pale-burnt-lake",
+        "pinkish-cinnamon",
+        "olive",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "259",
+      "colours": [
+        "lemon-yellow",
+        "green-blue",
+        "helvetia-blue",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "260",
+      "colours": [
+        "old-rose",
+        "vinaceous-cinnamon",
+        "glaucous-green",
+        "sea-green"
+      ]
+    },
+    {
+      "id": "261",
+      "colours": [
+        "red",
+        "pale-lemon-yellow",
+        "calamine-blue",
+        "warm-gray"
+      ]
+    },
+    {
+      "id": "262",
+      "colours": [
+        "eugenia-red-b",
+        "ivory-buff",
+        "citrine",
+        "cossack-green"
+      ]
+    },
+    {
+      "id": "263",
+      "colours": [
+        "burnt-sienna",
+        "pinkish-cinnamon",
+        "turquoise-green",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "264",
+      "colours": [
+        "corinthian-pink",
+        "red-orange",
+        "dark-greenish-glaucous",
+        "cerulian-blue"
+      ]
+    },
+    {
+      "id": "265",
+      "colours": [
+        "old-rose",
+        "apricot-yellow",
+        "olive-yellow",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "266",
+      "colours": [
+        "spectrum-red",
+        "ivory-buff",
+        "rainette-green",
+        "benzol-green"
+      ]
+    },
+    {
+      "id": "267",
+      "colours": [
+        "cream-yellow",
+        "yellow-orange",
+        "benzol-green",
+        "blue"
+      ]
+    },
+    {
+      "id": "268",
+      "colours": [
+        "light-brown-drab",
+        "raw-sienna",
+        "deep-slate-olive",
+        "nile-blue"
+      ]
+    },
+    {
+      "id": "269",
+      "colours": [
+        "raw-sienna",
+        "pale-burnt-lake",
+        "aconite-violet",
+        "black"
+      ]
+    },
+    {
+      "id": "270",
+      "colours": [
+        "eugenia-red-b",
+        "sulpher-yellow",
+        "olive-green",
+        "cossack-green"
+      ]
+    },
+    {
+      "id": "271",
+      "colours": [
+        "pomegranite-purple",
+        "cobalt-green",
+        "green-blue",
+        "deep-slate-green"
+      ]
+    },
+    {
+      "id": "272",
+      "colours": [
+        "pale-lemon-yellow",
+        "orange",
+        "turquoise-green",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "273",
+      "colours": [
+        "hermosa-pink",
+        "pansy-purple",
+        "sudan-brown",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "274",
+      "colours": [
+        "peach-red",
+        "dark-citrine",
+        "olympic-blue",
+        "light-mauve"
+      ]
+    },
+    {
+      "id": "275",
+      "colours": [
+        "etruscan-red",
+        "ecru",
+        "madder-brown",
+        "taupe-brown"
+      ]
+    },
+    {
+      "id": "276",
+      "colours": [
+        "eosine-pink",
+        "seashell-pink",
+        "yellow-green",
+        "black"
+      ]
+    },
+    {
+      "id": "277",
+      "colours": [
+        "spinel-red",
+        "rosolanc-purple",
+        "olive",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "278",
+      "colours": [
+        "cream-yellow",
+        "olive-ocher",
+        "cossack-green",
+        "dusky-green"
+      ]
+    },
+    {
+      "id": "279",
+      "colours": [
+        "raw-sienna",
+        "vinaceous-cinnamon",
+        "ecru",
+        "dark-tyrian-blue"
+      ]
+    },
+    {
+      "id": "280",
+      "colours": [
+        "eugenia-red-b",
+        "lincoln-green",
+        "laelia-pink",
+        "taupe-brown"
+      ]
+    },
+    {
+      "id": "281",
+      "colours": [
+        "pale-lemon-yellow",
+        "benzol-green",
+        "cobalt-green",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "282",
+      "colours": [
+        "eugenia-red-b",
+        "maple",
+        "cobalt-green",
+        "lilac"
+      ]
+    },
+    {
+      "id": "283",
+      "colours": [
+        "ochre-red",
+        "pale-burnt-lake",
+        "chromium-green",
+        "venice-green"
+      ]
+    },
+    {
+      "id": "284",
+      "colours": [
+        "eugenia-red-a",
+        "apricot-yellow",
+        "sea-green",
+        "dusky-green"
+      ]
+    },
+    {
+      "id": "285",
+      "colours": [
+        "light-brown-drab",
+        "burnt-sienna",
+        "peach-red",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "286",
+      "colours": [
+        "burnt-sienna",
+        "orange-yellow",
+        "peacock-blue",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "287",
+      "colours": [
+        "eosine-pink",
+        "pyrite-yellow",
+        "pale-kings-blue",
+        "calamine-blue"
+      ]
+    },
+    {
+      "id": "288",
+      "colours": [
+        "yellow-orange",
+        "sepia",
+        "taupe-brown",
+        "black"
+      ]
+    },
+    {
+      "id": "289",
+      "colours": [
+        "lemon-yellow",
+        "light-green-yellow",
+        "violet-blue",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "290",
+      "colours": [
+        "vistoris-lake",
+        "pale-lemon-yellow",
+        "lincoln-green",
+        "cobalt-green"
+      ]
+    },
+    {
+      "id": "291",
+      "colours": [
+        "light-green-yellow",
+        "sea-green",
+        "cobalt-green",
+        "calamine-blue"
+      ]
+    },
+    {
+      "id": "292",
+      "colours": [
+        "pale-lemon-yellow",
+        "pinkish-cinnamon",
+        "isabella-color",
+        "ecru"
+      ]
+    },
+    {
+      "id": "293",
+      "colours": [
+        "raw-sienna",
+        "turquoise-green",
+        "artemesia-green",
+        "green"
+      ]
+    },
+    {
+      "id": "294",
+      "colours": [
+        "sulpher-yellow",
+        "cream-yellow",
+        "cossack-green",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "295",
+      "colours": [
+        "cream-yellow",
+        "yellow",
+        "blue",
+        "dull-violet-black"
+      ]
+    },
+    {
+      "id": "296",
+      "colours": [
+        "sulpher-yellow",
+        "ochraceous-salmon",
+        "pale-raw-umber",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "297",
+      "colours": [
+        "burnt-sienna",
+        "yellow-orange",
+        "olive-green",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "298",
+      "colours": [
+        "raw-sienna",
+        "lemon-yellow",
+        "peach-red",
+        "black"
+      ]
+    },
+    {
+      "id": "299",
+      "colours": [
+        "indian-lake",
+        "vinaceous-cinnamon",
+        "oil-green",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "300",
+      "colours": [
+        "grenadine-pink",
+        "cream-yellow",
+        "turquoise-green",
+        "calamine-blue"
+      ]
+    },
+    {
+      "id": "301",
+      "colours": [
+        "spectrum-red",
+        "ivory-buff",
+        "rainette-green",
+        "aconite-violet"
+      ]
+    },
+    {
+      "id": "302",
+      "colours": [
+        "cream-yellow",
+        "ecru",
+        "nile-blue",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "303",
+      "colours": [
+        "naples-yellow",
+        "peach-red",
+        "deep-slate-olive",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "304",
+      "colours": [
+        "hays-russet",
+        "cream-yellow",
+        "dark-citrine",
+        "benzol-green"
+      ]
+    },
+    {
+      "id": "305",
+      "colours": [
+        "pinkish-cinnamon",
+        "apricot-yellow",
+        "citron-yellow",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "306",
+      "colours": [
+        "lemon-yellow",
+        "benzol-green",
+        "dull-viridian-green",
+        "nile-blue"
+      ]
+    },
+    {
+      "id": "307",
+      "colours": [
+        "carmine",
+        "grayish-lavender-a",
+        "aconite-violet",
+        "cotinga-purple"
+      ]
+    },
+    {
+      "id": "308",
+      "colours": [
+        "fawn",
+        "scarlet",
+        "english-red",
+        "cobalt-green"
+      ]
+    },
+    {
+      "id": "309",
+      "colours": [
+        "golden-yellow",
+        "apricot-orange",
+        "violet-blue",
+        "vandar-poels-blue"
+      ]
+    },
+    {
+      "id": "310",
+      "colours": [
+        "sulpher-yellow",
+        "pinkish-cinnamon",
+        "olive",
+        "deep-slate-olive"
+      ]
+    },
+    {
+      "id": "311",
+      "colours": [
+        "pompeian-red",
+        "cream-yellow",
+        "dark-greenish-glaucous",
+        "light-green-yellow"
+      ]
+    },
+    {
+      "id": "312",
+      "colours": [
+        "burnt-sienna",
+        "yellow-orange",
+        "artemesia-green",
+        "helvetia-blue"
+      ]
+    },
+    {
+      "id": "313",
+      "colours": [
+        "carmine",
+        "yellow",
+        "diamine-green",
+        "black"
+      ]
+    },
+    {
+      "id": "314",
+      "colours": [
+        "eosine-pink",
+        "hays-russet",
+        "deep-lyons-blue",
+        "dusky-madder-violet"
+      ]
+    },
+    {
+      "id": "315",
+      "colours": [
+        "grenadine-pink",
+        "sulpher-yellow",
+        "golden-yellow",
+        "eupatorium-purple"
+      ]
+    },
+    {
+      "id": "316",
+      "colours": [
+        "vandyke-red",
+        "dull-viridian-green",
+        "violet",
+        "red-violet"
+      ]
+    },
+    {
+      "id": "317",
+      "colours": [
+        "light-pinkish-cinnamon",
+        "ecru",
+        "lemon-yellow",
+        "turquoise-green"
+      ]
+    },
+    {
+      "id": "318",
+      "colours": [
+        "light-brownish-olive",
+        "blackish-olive",
+        "dusky-green",
+        "deep-slate-green"
+      ]
+    },
+    {
+      "id": "319",
+      "colours": [
+        "raw-sienna",
+        "apricot-yellow",
+        "yellow-orange",
+        "cossack-green"
+      ]
+    },
+    {
+      "id": "320",
+      "colours": [
+        "coral-red",
+        "sulpher-yellow",
+        "oil-green",
+        "light-glaucous-blue"
+      ]
+    },
+    {
+      "id": "321",
+      "colours": [
+        "light-brown-drab",
+        "sulpher-yellow",
+        "deep-slate-olive",
+        "salvia-blue"
+      ]
+    },
+    {
+      "id": "322",
+      "colours": [
+        "spectrum-red",
+        "brick-red",
+        "eupatorium-purple",
+        "blue-violet"
+      ]
+    },
+    {
+      "id": "323",
+      "colours": [
+        "cinnamon-buff",
+        "citron-yellow",
+        "madder-brown",
+        "black"
+      ]
+    },
+    {
+      "id": "324",
+      "colours": [
+        "pompeian-red",
+        "olympic-blue",
+        "aconite-violet",
+        "neutral-gray"
+      ]
+    },
+    {
+      "id": "325",
+      "colours": [
+        "eugenia-red-b",
+        "naples-yellow",
+        "yellow-ocher",
+        "deep-slate-green"
+      ]
+    },
+    {
+      "id": "326",
+      "colours": [
+        "sulpher-yellow",
+        "peach-red",
+        "yellow-green",
+        "night-green"
+      ]
+    },
+    {
+      "id": "327",
+      "colours": [
+        "eosine-pink",
+        "raw-sienna",
+        "ecru",
+        "grayish-lavender-b"
+      ]
+    },
+    {
+      "id": "328",
+      "colours": [
+        "brick-red",
+        "apricot-orange",
+        "vandyke-brown",
+        "light-porcelain-green"
+      ]
+    },
+    {
+      "id": "329",
+      "colours": [
+        "cream-yellow",
+        "grayish-lavender-b",
+        "cotinga-purple",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "330",
+      "colours": [
+        "olive-buff",
+        "nile-blue",
+        "salvia-blue",
+        "green-blue"
+      ]
+    },
+    {
+      "id": "331",
+      "colours": [
+        "indian-lake",
+        "dull-violet-black",
+        "light-mauve",
+        "violet"
+      ]
+    },
+    {
+      "id": "332",
+      "colours": [
+        "coral-red",
+        "scarlet",
+        "deep-slate-olive",
+        "dusky-green"
+      ]
+    },
+    {
+      "id": "333",
+      "colours": [
+        "burnt-sienna",
+        "lemon-yellow",
+        "cobalt-green",
+        "blue"
+      ]
+    },
+    {
+      "id": "334",
+      "colours": [
+        "seashell-pink",
+        "olive",
+        "yellow-green",
+        "antwarp-blue"
+      ]
+    },
+    {
+      "id": "335",
+      "colours": [
+        "vandyke-red",
+        "yellow-orange",
+        "violet",
+        "slate-color"
+      ]
+    },
+    {
+      "id": "336",
+      "colours": [
+        "eosine-pink",
+        "hays-russet",
+        "pale-lemon-yellow",
+        "blackish-olive"
+      ]
+    },
+    {
+      "id": "337",
+      "colours": [
+        "vistoris-lake",
+        "laelia-pink",
+        "violet-carmine",
+        "black"
+      ]
+    },
+    {
+      "id": "338",
+      "colours": [
+        "carmine-red",
+        "orange-yellow",
+        "dusky-green",
+        "grayish-lavender-b"
+      ]
+    },
+    {
+      "id": "339",
+      "colours": [
+        "ochraceous-salmon",
+        "english-red",
+        "light-glaucous-blue",
+        "violet-blue"
+      ]
+    },
+    {
+      "id": "340",
+      "colours": [
+        "peach-red",
+        "sea-green",
+        "neutral-gray",
+        "black"
+      ]
+    },
+    {
+      "id": "341",
+      "colours": [
+        "grenadine-pink",
+        "cossack-green",
+        "deep-slate-olive",
+        "light-glaucous-blue"
+      ]
+    },
+    {
+      "id": "342",
+      "colours": [
+        "corinthian-pink",
+        "cream-yellow",
+        "orange-citrine",
+        "deep-slate-olive"
+      ]
+    },
+    {
+      "id": "343",
+      "colours": [
+        "burnt-sienna",
+        "ivory-buff",
+        "deep-grayish-olive",
+        "vandar-poels-blue"
+      ]
+    },
+    {
+      "id": "344",
+      "colours": [
+        "cinnamon-buff",
+        "deep-lyons-blue",
+        "aconite-violet",
+        "black"
+      ]
+    },
+    {
+      "id": "345",
+      "colours": [
+        "hays-russet",
+        "nile-blue",
+        "venice-green",
+        "blue-violet"
+      ]
+    },
+    {
+      "id": "346",
+      "colours": [
+        "rosolanc-purple",
+        "turquoise-green",
+        "light-green-yellow",
+        "andover-green"
+      ]
+    },
+    {
+      "id": "347",
+      "colours": [
+        "olive-yellow",
+        "sea-green",
+        "helvetia-blue",
+        "lilac"
+      ]
+    },
+    {
+      "id": "348",
+      "colours": [
+        "olive-buff",
+        "cossack-green",
+        "deep-slate-olive",
+        "cotinga-purple"
+      ]
+    }
+  ]
+}

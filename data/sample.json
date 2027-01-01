@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "source": "Original demonstration palettes. No entries transcribed from Wada.",
+  "colours": [
+    { "id": "ink", "name": "Ink", "hex": "#203049" },
+    { "id": "apricot", "name": "Apricot", "hex": "#FFB480" },
+    { "id": "linen", "name": "Linen", "hex": "#FCF4DD" },
+    { "id": "lagoon", "name": "Lagoon", "hex": "#197575" },
+    { "id": "clay", "name": "Fired Clay", "hex": "#BF4938" }
+  ],
+  "combinations": [
+    { "id": "demo-01", "colours": ["ink", "apricot"] },
+    { "id": "demo-02", "colours": ["lagoon", "linen", "clay"] },
+    { "id": "demo-03", "colours": ["linen", "ink", "lagoon", "apricot"] }
+  ]
+}

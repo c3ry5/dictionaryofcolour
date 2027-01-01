@@ -1,0 +1,32 @@
+{
+  "name": "dictionaryofcolour",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./sample.json": "./data/sample.json",
+    "./schema.json": "./data/schema.json",
+    "./wada.json": "./data/wada.json"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "prepare": "npm run build",
+    "start": "npm run build && python3 -m http.server 8080 --bind 127.0.0.1",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "ajv": "^8.21.0",
+    "typescript": "6.0.3"
+  },
+  "description": "Explore Sanzo Wada’s colour combinations, match colours and export palettes.",
+  "files": [
+    "dist",
+    "data"
+  ],
+  "types": "./dist/index.d.ts"
+}
