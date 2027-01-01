@@ -4,6 +4,13 @@ on:
   pull_request:
     branches: [main]
     types: [closed]
+    # Pages deploys independently. Only package inputs trigger a release.
+    paths:
+      - 'src/**'
+      - 'data/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
 
 permissions:
   contents: write
