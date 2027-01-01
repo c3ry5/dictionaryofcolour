@@ -29,12 +29,44 @@ dialog::backdrop{background:#1119}
 article{margin:16px 0;line-height:1.6}
 article small{display:block}
 a{color:inherit}
+#guide{border-block:1px solid #aca99e;margin:0 0 24px;scroll-margin:16px}
+summary{cursor:pointer;font-size:22px;padding:16px 0}
+summary small{display:inline-block;margin-left:12px}
+.guide-body{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,2fr);gap:3vw;padding:8px 0 24px}
+.guide-body p{line-height:1.55;margin:10px 0}
+.guide-body button[aria-pressed=true]{background:#24241e;color:#faf8f1}
+#methods{display:flex;gap:6px;flex-wrap:wrap}
+pre{background:#eeeae0;padding:16px;overflow:auto;line-height:1.6;font-size:13px}
+#preview{height:72px;border:1px solid #24241e22;margin:14px 0}
+#use{margin-top:16px;width:100%;background:#24241e;color:#faf8f1}
+@media(max-width:700px){.guide-body{grid-template-columns:minmax(0,1fr)}summary small{display:block;margin:6px 0 0}}
 </style>
 <header><span>159 colours &nbsp; / &nbsp; 348 combinations</span></header>
 <h1>Dictionary <em>of</em> Colour</h1>
 <p class="intro">Sanzo Wada (1883–1967) was a Japanese artist, costume designer and colour researcher.
 Explore 348 of his palettes from
 <a href="https://en.seigensha.com/books/978-4-86152-247-5/"><cite>A Dictionary of Color Combinations</cite></a>.</p>
+<details id="guide">
+<summary>Implementation guides <small>CSS · Tailwind · JavaScript / TypeScript · Design tokens</small></summary>
+<div class="guide-body">
+<div>
+<label for="number">Combination №</label>
+<select id="number"></select>
+<div id="preview"></div>
+<div id="names"></div>
+<p>Choose a number here or open a palette below and select “Use this palette”.</p>
+</div>
+<div>
+<div id="methods" role="group" aria-label="Implementation method">
+<button data-method="css">CSS</button>
+<button data-method="tailwind">Tailwind v4</button>
+<button data-method="js">JS / TS</button>
+<button data-method="tokens">Design tokens</button>
+</div>
+<div id="steps"></div>
+</div>
+</div>
+</details>
 <nav>
 <input type="search" aria-label="Search by name, number or HEX" placeholder="Colour, palette number or #RRGGBB">
 <select aria-label="Palette size"><option value="">All sizes</option><option value="2">Pairs</option><option value="3">Trios</option><option value="4">Quartets</option></select>
@@ -46,6 +78,7 @@ Explore 348 of his palettes from
 <div class="row"><strong></strong><button id="close">Close ×</button></div>
 <section></section>
 <div class="row"><select aria-label="Export format"><option value="css">CSS variables</option><option value="tailwind">Tailwind v4</option><option value="tokens">Design tokens</option></select><button id="copy">Copy palette</button></div>
+<button id="use">Use this palette →</button>
 </dialog>
 <script type="module" src="./explorer.js"></script>
 </html>
