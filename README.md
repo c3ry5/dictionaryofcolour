@@ -142,7 +142,11 @@ console.log(wada.findCombinations({ contains: 'hermosa-pink' }))
    Review the changes and merge when ready to publish. Keep the develop branch
    for future work. A merge commit keeps the two branches' shared history.
 3. Check the [Actions run](https://github.com/c3ry5/dictionaryofcolour/actions).
-   The [workflow](.github/workflows/publish.yml) tests the merged commit,
+   Pages deploys on every push to main. Website-only changes, including
+   edits to `index.html` and `explorer.js`, leave the package version unchanged.
+   The [release workflow](.github/workflows/publish.yml) runs only when the PR
+   changes `src/`, `data/`, `package.json`, `package-lock.json` or `tsconfig.json`.
+   Mixed site and package changes trigger both workflows. The release job tests the merged commit,
    creates a GitHub release with generated notes and publishes the npm package.
    It uses the built-in GitHub token. Direct pushes and unmerged PRs skip release.
 
