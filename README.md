@@ -83,7 +83,7 @@ and run `npm test` before accepting changes.
 ## Install from a local npm package
 
 Run `npm pack` in this repository. In another project, run
-`npm install /path/to/c3ry5-dictionaryofcolour-0.1.0.tgz` and use the Wada API
+`npm install /path/to/c3ry5-dictionaryofcolour-0.1.1.tgz` and use the Wada API
 example above. The package includes ES modules, TypeScript declarations,
 JSON datasets, schema and data licence. The explorer stays in this repository.
 For TypeScript with Node ESM use a .mts file or a module package, NodeNext
@@ -135,8 +135,11 @@ console.log(wada.findCombinations({ contains: 'hermosa-pink' }))
    It uses the built-in GitHub token. Direct pushes and unmerged PRs skip release.
 
 The latest stable tag in the merged history determines the next patch version.
-For example, `v0.1.0` leads to `v0.1.1`. The workflow changes package files
-only on the runner. To choose a higher version, run a command such as
+For example, `v0.1.1` leads to `v0.1.2`. The workflow commits both package
+files on main and pushes the release commit and tag together after tests pass.
+GitHub Actions needs permission to push to main. If develop has no new work,
+the workflow also tries to fast-forward it. Otherwise merge main into develop
+before the next release. To choose a higher version, run a command such as
 `npm version 0.2.0 --no-git-tag-version` on develop and commit both package files.
 If publishing fails after release creation, fix the registry issue and rerun
 the failed job to reuse the same tag.
